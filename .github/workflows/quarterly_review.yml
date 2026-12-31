@@ -1,0 +1,81 @@
+name: Quarter-End Review & Strategy Feedback (분기말 공식 평가)
+
+on:
+  schedule:
+    # 09:30 UTC = 18:30 KST (KRX 장 마감 및 월간 분석 완료 후)
+    # 3·6·9·12월 30~31일 트리거 후 src/ci_runner.py가 정확한 분기말(3/31, 6/30, 9/30, 12/30)에만 실행
+    - cron: "30 9 30-31 3,6,9,12 *"
+  workflow_dispatch:
+    inputs:
+      period:
+        description: "Optional quarter label override (e.g. 2027_Q1)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  quarterly-review:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Korean fonts & Python dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run Quarter-End Re-Analysis & Strategy Feedback Pipeline
+        env:
+          INPUT_PERIOD: ${{ github.event.inputs.period }}
+        run: |
+          FORCE_FLAG=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            FORCE_FLAG="--force"
+          fi
+          PERIOD_FLAG=""
+          if [ -n "$INPUT_PERIOD" ]; then
+            PERIOD_FLAG="--period $INPUT_PERIOD"
+          fi
+          python -m src.ci_runner --task quarterly $FORCE_FLAG $PERIOD_FLAG
+
+      - name: Commit & Push Quarterly Review Report
+        id: commit_step
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain)" ]; then
+            QUARTER_TAG=$(TZ=Asia/Seoul python -c "from datetime import datetime; from zoneinfo import ZoneInfo; n=datetime.now(ZoneInfo('Asia/Seoul')); print(f'{n.year}_Q{(n.month-1)//3+1}')")
+            echo "quarter_tag=${QUARTER_TAG}" >> "$GITHUB_OUTPUT"
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git add data/ docs/
+            git commit -m "chore(quarterly): automated quarter-end evaluation & rebalance report (${QUARTER_TAG})"
+            git push
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "No changes to commit."
+          fi
+
+      - name: Open Quarter-End Review Notification Issue
+        if: steps.commit_step.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          QUARTER_TAG: ${{ steps.commit_step.outputs.quarter_tag }}
+        run: |
+          REPORT_FILE="docs/reviews/${QUARTER_TAG}_review.md"
+          if [ -f "$REPORT_FILE" ]; then
+            gh issue create \
+              --title "[DA-lab 분기 평가] ${QUARTER_TAG} 개인연금 가상투자 성과 및 전략 피드백 리포트" \
+              --body-file "$REPORT_FILE"
+          fi

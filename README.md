@@ -43,6 +43,9 @@
 
 ```text
 DA-lab/
+├── .github/workflows/
+│   ├── monthly_analysis.yml     # 매월 말일 18:00 KST 월간 전략 분석 자동 실행·커밋
+│   └── quarterly_review.yml     # 분기말(3/31, 6/30, 9/30, 12/30 18:30 KST) 공식 평가·Issue 알림
 ├── README.md
 ├── requirements.txt
 ├── config/
@@ -53,7 +56,7 @@ DA-lab/
 │   ├── 03_backtest_analysis.md
 │   ├── 04_model_portfolios.md
 │   ├── 05_paper_trading_2027.md
-│   ├── monthly/                 # 매월 자동/정기 생성 월간 전략 분석 리포트
+│   ├── monthly/                 # 매월 자동 생성 월간 전략 분석 리포트
 │   └── reviews/                 # 분기말 자동 생성 사후 평가·전략 피드백 리포트
 ├── src/
 │   ├── universe.py              # 47개 후보 ETF 메타데이터 (KOFIA 실부담비용·IRP 적격 여부)
@@ -63,6 +66,7 @@ DA-lab/
 │   ├── paper_portfolio.py       # 2027년 1월+ 계좌별 정수 주 가상 투자 시뮬레이터 (분배금·IRP 70%·분기 리밸런싱)
 │   ├── monthly_analysis.py      # 매월 전략 분석·조기경보·익월 적립 우선배분 리포트 생성기
 │   ├── quarterly_review.py      # 분기말 가설 사후 검증·종목 건전성 감사·전략 재반영 제안 엔진
+│   ├── ci_runner.py             # GitHub Actions용 KST 월말/분기말 자동 실행 오케스트레이터
 │   ├── visualize.py             # 리서치 시각화 차트 5종 생성
 │   ├── visualize_sim.py         # 가상 투자 성과·시간가중수익률 차트 생성
 │   └── run_all.py               # 전체 파이프라인 원클릭 재현 실행기
@@ -75,7 +79,11 @@ DA-lab/
 
 ---
 
-## 재현 및 정기 업데이트 실행 방법
+## 자동화 스케줄 (GitHub Actions) & 수동 실행 방법
+
+- **매월 전략 분석 (`.github/workflows/monthly_analysis.yml`)**: 매월 말일 `18:00 KST` (12월은 KRX 폐장일 30일) 자동 실행 → 최신 시세·스코어카드·가상 투자 원장·월간 분석 리포트(`docs/monthly/`) 자동 커밋
+- **분기말 공식 평가 (`.github/workflows/quarterly_review.yml`)**: 매년 `3/31, 6/30, 9/30, 12/30 18:30 KST` 자동 실행 → 분기 사후 검증 리포트(`docs/reviews/`) 커밋 및 **GitHub Issue 자동 생성 알림**
+- 두 워크플로우 모두 GitHub `Actions` 탭에서 **Run workflow(`workflow_dispatch`)**로 언제든 수동 즉시 실행 가능
 
 ```bash
 # 1. 가상환경 구성 및 의존성 설치
@@ -89,6 +97,6 @@ python3 -m venv .venv
 .venv/bin/python -m src.paper_portfolio --mode live
 .venv/bin/python -m src.monthly_analysis --live --month 2027_01 --m-start 2027-01-01 --m-end 2027-01-31 --cum-start 2027-01-01
 
-# 4. 분기말 재분석 및 전략 재반영 리포트 생성 (매년 3·6·9·12월 말 자동 스케줄 연동)
+# 4. 분기말 재분석 및 전략 재반영 리포트 생성 (예: 2027-Q1)
 .venv/bin/python -m src.quarterly_review --live --period 2027_Q1 --q-start 2027-01-01 --q-end 2027-03-31 --cum-start 2027-01-01
 ```

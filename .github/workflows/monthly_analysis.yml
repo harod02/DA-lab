@@ -1,0 +1,63 @@
+name: Monthly Strategy Analysis (매월 전략 분석)
+
+on:
+  schedule:
+    # 09:00 UTC = 18:00 KST (KRX 15:30 장 마감 후)
+    # 28~31일 트리거 후 src/ci_runner.py가 정확한 KST 월말(12월은 KRX 폐장일 30일)에만 실행
+    - cron: "0 9 28-31 * *"
+  workflow_dispatch:
+    inputs:
+      period:
+        description: "Optional month label override (e.g. 2027_01)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  monthly-analysis:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install Korean fonts & Python dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run Monthly Strategy Analysis Pipeline
+        env:
+          INPUT_PERIOD: ${{ github.event.inputs.period }}
+        run: |
+          FORCE_FLAG=""
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            FORCE_FLAG="--force"
+          fi
+          PERIOD_FLAG=""
+          if [ -n "$INPUT_PERIOD" ]; then
+            PERIOD_FLAG="--period $INPUT_PERIOD"
+          fi
+          python -m src.ci_runner --task monthly $FORCE_FLAG $PERIOD_FLAG
+
+      - name: Commit & Push Updated Analysis Artifacts
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if [ -n "$(git status --porcelain)" ]; then
+            TODAY_KST=$(TZ=Asia/Seoul date +%Y-%m)
+            git add data/ docs/
+            git commit -m "chore(monthly): automated strategy analysis & paper ledger update (${TODAY_KST})"
+            git push
+          else
+            echo "No changes to commit (skipped or already up-to-date)."
+          fi

@@ -2,7 +2,7 @@
 
 > **전략 기준 버전**: [`config/strategy_v1_2027Q1.json`](../config/strategy_v1_2027Q1.json) (`v1.1-2027Q1`)  
 > **가상 투자 개시일**: **2027년 1월 첫 영업일** (매월 첫 영업일 정기 매수 · 연금저축 월 50만 원 + IRP 월 25만 원 = 월 75만 원)  
-> **운영 주기**: **매월 전략 분석(`docs/monthly/`)** + **분기말(3·6·9·12월 30일 18:00 KST) 자동 재분석·리밸런싱·전략 개정(`docs/reviews/`)** — 첫 공식 분기 평가: **`2027-Q1` (2027년 3월 30일)**
+> **자동화 운영 (GitHub Actions)**: **매월 말일 18:00 KST 월간 전략 분석**([`monthly_analysis.yml`](../.github/workflows/monthly_analysis.yml)) + **분기말(3/31, 6/30, 9/30, 12/30 18:30 KST) 공식 평가·리밸런싱·GitHub Issue 알림**([`quarterly_review.yml`](../.github/workflows/quarterly_review.yml))
 
 ---
 
