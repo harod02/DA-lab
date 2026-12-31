@@ -36,6 +36,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run Monthly Strategy Analysis Pipeline
+        id: run_pipeline
         env:
           INPUT_PERIOD: ${{ github.event.inputs.period }}
         run: |
@@ -50,14 +51,34 @@ jobs:
           python -m src.ci_runner --task monthly $FORCE_FLAG $PERIOD_FLAG
 
       - name: Commit & Push Updated Analysis Artifacts
+        if: steps.run_pipeline.outputs.executed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -n "$(git status --porcelain)" ]; then
-            TODAY_KST=$(TZ=Asia/Seoul date +%Y-%m)
+            PERIOD="${{ steps.run_pipeline.outputs.period_label }}"
             git add data/ docs/
-            git commit -m "chore(monthly): automated strategy analysis & paper ledger update (${TODAY_KST})"
+            git commit -m "chore(monthly): automated strategy analysis & paper ledger update (${PERIOD})"
             git push
           else
-            echo "No changes to commit (skipped or already up-to-date)."
+            echo "No changes to commit."
           fi
+
+      - name: Send Monthly Analysis Report to Gmail
+        if: steps.run_pipeline.outputs.executed == 'true'
+        env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+          REPORT_PATH: ${{ steps.run_pipeline.outputs.report_path }}
+          CHART_PATH: ${{ steps.run_pipeline.outputs.chart_path }}
+          PERIOD: ${{ steps.run_pipeline.outputs.period_label }}
+        run: |
+          CHART_FLAG=""
+          if [ -n "$CHART_PATH" ] && [ -f "$CHART_PATH" ]; then
+            CHART_FLAG="--chart $CHART_PATH"
+          fi
+          python -m src.send_email \
+            --report "$REPORT_PATH" \
+            --subject "[DA-lab 월간 전략 분석] ${PERIOD} 개인연금 가상투자 성과 및 익월 매수 가이드" \
+            $CHART_FLAG

@@ -74,6 +74,18 @@ def resolve_period_windows(dt_kst: datetime, override_period: str | None = None)
     }
 
 
+def _write_github_output(kv: dict) -> None:
+    """Append key=value pairs to GITHUB_OUTPUT when running inside GitHub Actions."""
+    import os
+
+    out_file = os.environ.get("GITHUB_OUTPUT")
+    if not out_file:
+        return
+    with open(out_file, "a", encoding="utf-8") as fh:
+        for k, v in kv.items():
+            fh.write(f"{k}={v}\n")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description="DA-lab GitHub Actions CI Runner")
     parser.add_argument("--task", choices=["monthly", "quarterly"], required=True)
@@ -90,9 +102,11 @@ def main() -> None:
     print(json.dumps({"task": args.task, "should_run": should_run, "force": args.force, **windows}, indent=2, ensure_ascii=False))
 
     if args.dry_run:
+        _write_github_output({"executed": "false"})
         return
     if not should_run:
         print(f"[ci_runner] Today ({windows['date_kst']} KST) is not the scheduled target day for '{args.task}'. Skipping cleanly.")
+        _write_github_output({"executed": "false"})
         return
 
     # 1. Refresh full market dataset, 47-ETF scorecard, dual backtest & base charts
@@ -111,15 +125,17 @@ def main() -> None:
     live_holdings = SIM_DIR / "live_2027_holdings.csv"
     if not live_summary.exists():
         print("[ci_runner] Live 2027+ trading data is not yet available (pre-2027 market open). Exiting cleanly.")
+        _write_github_output({"executed": "false"})
         return
 
     # 3. Generate live simulation performance chart
     print("\n[ci_runner] Step 3/4: Updating live simulation performance chart...")
     generate_simulation_charts(is_live=True)
+    chart_path = Path(__file__).resolve().parent.parent / "data" / "charts" / "06_live_2027_paper_tracking.png"
 
     # 4. Run monthly analysis (always) + quarterly official review (if quarterly task)
     print(f"\n[ci_runner] Step 4/4: Running {args.task} evaluation report...")
-    generate_monthly_analysis(
+    monthly_report = generate_monthly_analysis(
         month_label=windows["month_label"],
         summary_csv=live_summary,
         daily_nav_csv=live_daily,
@@ -130,8 +146,10 @@ def main() -> None:
         is_dress_rehearsal=False,
     )
 
+    primary_report = monthly_report
+    period_label = windows["month_label"]
     if args.task == "quarterly":
-        generate_quarterly_review(
+        primary_report = generate_quarterly_review(
             period_label=windows["quarter_label"],
             summary_csv=live_summary,
             daily_nav_csv=live_daily,
@@ -141,7 +159,16 @@ def main() -> None:
             cum_start=windows["cum_start"],
             is_dress_rehearsal=False,
         )
+        period_label = windows["quarter_label"]
 
+    _write_github_output(
+        {
+            "executed": "true",
+            "period_label": period_label,
+            "report_path": str(primary_report),
+            "chart_path": str(chart_path) if chart_path.exists() else "",
+        }
+    )
     print(f"\n[ci_runner] Completed '{args.task}' run successfully.")
 
 

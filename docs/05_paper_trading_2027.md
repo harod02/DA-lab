@@ -107,3 +107,14 @@
 | **종목 규모·유동성** | AUM ≥ 1,000억, 거래대금 ≥ 5억 | 일시적 거래대금 둔화 | AUM 1,000억 미만 또는 상장폐지 우려 발생 시 즉시 교체 |
 | **목표 비중 괴리(Drift)** | 계좌 내 최대 괴리 `< ±5%p` | ±2~5%p 구간 (`NEXT_DCA_PRIORITY`로 흡수) | **±5%p 이상 초과** 또는 **IRP 위험자산 > 70%** 시 분기 말 리밸런싱 매매 실행 |
 | **전략 버전 관리** | `strategy_v1_2027Q1.json` 유지 | 분기 리뷰 리포트에 관찰 이력 기록 | `config/strategy_v2_2027Q3.json` 등 신규 버전 생성 및 `changelog`에 근거 명시 |
+
+### 4.3 Gmail 자동 발송 설정 (GitHub Actions Secrets)
+
+월간 분석(`monthly_analysis.yml`)과 분기말 공식 평가(`quarterly_review.yml`)가 완료되면 [`src/send_email.py`](../src/send_email.py)가 Markdown 리포트를 HTML 이메일로 변환하고 성과 차트를 본문에 삽입하여 Gmail로 발송합니다.
+
+1. **Google 앱 비밀번호 발급**: [Google 계정 보안 → 2단계 인증 → 앱 비밀번호](https://myaccount.google.com/apppasswords)에서 `DA-lab`용 16자리 앱 비밀번호 생성
+2. **GitHub Secrets 등록**: 저장소 **Settings → Secrets and variables → Actions → New repository secret**에서 아래 시크릿 등록
+   - `GMAIL_ADDRESS`: 발신 및 수신에 사용할 본인 Gmail 주소 (예: `you@gmail.com`)
+   - `GMAIL_APP_PASSWORD`: 1단계에서 발급받은 16자리 앱 비밀번호 (공백 제외)
+   - `RECIPIENT_EMAIL` *(선택)*: 발신 주소와 다른 주소로 받고 싶을 때만 추가 (미설정 시 `GMAIL_ADDRESS`로 발송)
+3. **즉시 테스트**: GitHub **Actions → Monthly Strategy Analysis → Run workflow** 클릭으로 테스트 발송 확인 (시크릿 미등록 상태에서는 에러 없이 메일 단계만 자동 건너뜀)

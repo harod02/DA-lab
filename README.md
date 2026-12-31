@@ -67,6 +67,7 @@ DA-lab/
 │   ├── monthly_analysis.py      # 매월 전략 분석·조기경보·익월 적립 우선배분 리포트 생성기
 │   ├── quarterly_review.py      # 분기말 가설 사후 검증·종목 건전성 감사·전략 재반영 제안 엔진
 │   ├── ci_runner.py             # GitHub Actions용 KST 월말/분기말 자동 실행 오케스트레이터
+│   ├── send_email.py            # 월간·분기 리포트 HTML 변환 및 차트 첨부 Gmail 자동 발송기
 │   ├── visualize.py             # 리서치 시각화 차트 5종 생성
 │   ├── visualize_sim.py         # 가상 투자 성과·시간가중수익률 차트 생성
 │   └── run_all.py               # 전체 파이프라인 원클릭 재현 실행기
@@ -79,11 +80,11 @@ DA-lab/
 
 ---
 
-## 자동화 스케줄 (GitHub Actions) & 수동 실행 방법
+## 자동화 스케줄 (GitHub Actions + Gmail 발송) & 수동 실행 방법
 
-- **매월 전략 분석 (`.github/workflows/monthly_analysis.yml`)**: 매월 말일 `18:00 KST` (12월은 KRX 폐장일 30일) 자동 실행 → 최신 시세·스코어카드·가상 투자 원장·월간 분석 리포트(`docs/monthly/`) 자동 커밋
-- **분기말 공식 평가 (`.github/workflows/quarterly_review.yml`)**: 매년 `3/31, 6/30, 9/30, 12/30 18:30 KST` 자동 실행 → 분기 사후 검증 리포트(`docs/reviews/`) 커밋 및 **GitHub Issue 자동 생성 알림**
-- 두 워크플로우 모두 GitHub `Actions` 탭에서 **Run workflow(`workflow_dispatch`)**로 언제든 수동 즉시 실행 가능
+- **매월 전략 분석 (`.github/workflows/monthly_analysis.yml`)**: 매월 말일 `18:00 KST` (12월은 KRX 폐장일 30일) 자동 실행 → 최신 시세·스코어카드·가상 투자 원장·월간 분석 리포트(`docs/monthly/`) 자동 커밋 + **Gmail HTML 리포트·차트 발송**
+- **분기말 공식 평가 (`.github/workflows/quarterly_review.yml`)**: 매년 `3/31, 6/30, 9/30, 12/30 18:30 KST` 자동 실행 → 분기 사후 검증 리포트(`docs/reviews/`) 커밋 + **GitHub Issue 및 Gmail 자동 발송**
+- **Gmail 발송 활성화**: 저장소 `Settings → Secrets and variables → Actions`에 `GMAIL_ADDRESS`, `GMAIL_APP_PASSWORD` 등록 (상세 절차: [05_paper_trading_2027.md](docs/05_paper_trading_2027.md#43-gmail-자동-발송-설정-github-actions-secrets))
 
 ```bash
 # 1. 가상환경 구성 및 의존성 설치

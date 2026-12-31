@@ -37,6 +37,7 @@ jobs:
           pip install -r requirements.txt
 
       - name: Run Quarter-End Re-Analysis & Strategy Feedback Pipeline
+        id: run_pipeline
         env:
           INPUT_PERIOD: ${{ github.event.inputs.period }}
         run: |
@@ -52,15 +53,15 @@ jobs:
 
       - name: Commit & Push Quarterly Review Report
         id: commit_step
+        if: steps.run_pipeline.outputs.executed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           if [ -n "$(git status --porcelain)" ]; then
-            QUARTER_TAG=$(TZ=Asia/Seoul python -c "from datetime import datetime; from zoneinfo import ZoneInfo; n=datetime.now(ZoneInfo('Asia/Seoul')); print(f'{n.year}_Q{(n.month-1)//3+1}')")
-            echo "quarter_tag=${QUARTER_TAG}" >> "$GITHUB_OUTPUT"
+            PERIOD="${{ steps.run_pipeline.outputs.period_label }}"
             echo "changed=true" >> "$GITHUB_OUTPUT"
             git add data/ docs/
-            git commit -m "chore(quarterly): automated quarter-end evaluation & rebalance report (${QUARTER_TAG})"
+            git commit -m "chore(quarterly): automated quarter-end evaluation & rebalance report (${PERIOD})"
             git push
           else
             echo "changed=false" >> "$GITHUB_OUTPUT"
@@ -71,11 +72,30 @@ jobs:
         if: steps.commit_step.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          QUARTER_TAG: ${{ steps.commit_step.outputs.quarter_tag }}
+          PERIOD: ${{ steps.run_pipeline.outputs.period_label }}
+          REPORT_PATH: ${{ steps.run_pipeline.outputs.report_path }}
         run: |
-          REPORT_FILE="docs/reviews/${QUARTER_TAG}_review.md"
-          if [ -f "$REPORT_FILE" ]; then
+          if [ -f "$REPORT_PATH" ]; then
             gh issue create \
-              --title "[DA-lab 분기 평가] ${QUARTER_TAG} 개인연금 가상투자 성과 및 전략 피드백 리포트" \
-              --body-file "$REPORT_FILE"
+              --title "[DA-lab 분기 평가] ${PERIOD} 개인연금 가상투자 성과 및 전략 피드백 리포트" \
+              --body-file "$REPORT_PATH"
           fi
+
+      - name: Send Quarter-End Review Report to Gmail
+        if: steps.run_pipeline.outputs.executed == 'true'
+        env:
+          GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          RECIPIENT_EMAIL: ${{ secrets.RECIPIENT_EMAIL }}
+          REPORT_PATH: ${{ steps.run_pipeline.outputs.report_path }}
+          CHART_PATH: ${{ steps.run_pipeline.outputs.chart_path }}
+          PERIOD: ${{ steps.run_pipeline.outputs.period_label }}
+        run: |
+          CHART_FLAG=""
+          if [ -n "$CHART_PATH" ] && [ -f "$CHART_PATH" ]; then
+            CHART_FLAG="--chart $CHART_PATH"
+          fi
+          python -m src.send_email \
+            --report "$REPORT_PATH" \
+            --subject "[DA-lab 분기말 공식 평가] ${PERIOD} 사후 검증·리밸런싱 및 전략 재반영 리포트" \
+            $CHART_FLAG
