@@ -1,0 +1,87 @@
+{
+  "month": "2026_12_test",
+  "analysis_cycle": "monthly",
+  "strategy_version": "v1.1-2027Q1",
+  "month_window": [
+    "2026-12-01",
+    "2026-12-31"
+  ],
+  "cumulative_window": [
+    "2026-01-01",
+    "2026-12-31"
+  ],
+  "is_dress_rehearsal": true,
+  "generated_at": "2026-12-31T06:07:17.688125",
+  "models": [
+    {
+      "model_id": "Model_A_CoreGrowth",
+      "month_twr_pct": 1.44,
+      "cum_twr_pct": 2.6,
+      "xirr_pct": -7.81,
+      "twr_mdd_pct": -20.16,
+      "twr_sharpe": -0.028,
+      "final_value_krw": 8618478.0,
+      "total_deposited_krw": 9000000.0,
+      "ending_irp_risky_pct": 68.51,
+      "cum_net_div_krw": 58138.0
+    },
+    {
+      "model_id": "Model_B_BalancedSharpe",
+      "month_twr_pct": 1.19,
+      "cum_twr_pct": 8.79,
+      "xirr_pct": -6.55,
+      "twr_mdd_pct": -18.91,
+      "twr_sharpe": 0.398,
+      "final_value_krw": 8680676.0,
+      "total_deposited_krw": 9000000.0,
+      "ending_irp_risky_pct": 69.19,
+      "cum_net_div_krw": 90286.0
+    },
+    {
+      "model_id": "Model_C_MaxGrowth",
+      "month_twr_pct": 2.44,
+      "cum_twr_pct": -0.45,
+      "xirr_pct": -9.06,
+      "twr_mdd_pct": -22.55,
+      "twr_sharpe": -0.217,
+      "final_value_krw": 8556757.0,
+      "total_deposited_krw": 9000000.0,
+      "ending_irp_risky_pct": 69.81,
+      "cum_net_div_krw": 34557.0
+    }
+  ],
+  "monthly_hypothesis_pulse": [
+    {
+      "id": "H1_FX_UH_vs_H",
+      "title": "환노출(UH) vs 환헤지(H) 우위 검증",
+      "quarter_metric": "당분기 S&P500 UH +1.55% vs H +0.80%",
+      "cumulative_metric": "누적 S&P500 UH +0.35% vs H +6.69%",
+      "status": "PASS (가설 부합)",
+      "action": "환노출 기본 원칙 유지"
+    },
+    {
+      "id": "H2_IRP_Mixed_vs_Bond",
+      "title": "IRP 안전자산 30%: 공격적 혼합형 vs 순수 채권·파킹",
+      "quarter_metric": "당분기 혼합형 최고 +2.48% vs 방어형 최고 +1.42%",
+      "cumulative_metric": "누적 혼합형 최고 -1.38% vs 방어형 최고 +3.46%",
+      "status": "PASS (가설 부합)",
+      "action": "IRP 30% 공격적 혼합형 유지"
+    },
+    {
+      "id": "H3_Standard_vs_CoveredCall",
+      "title": "일반 지수형 vs 커버드콜 총수익(분배금 재투자) 비교",
+      "quarter_metric": "당분기 미배당 +0.41% vs CC +0.73% ; 나스닥 +3.87% vs CC +3.55%",
+      "cumulative_metric": "누적 미배당 +20.29% vs CC +20.34%",
+      "status": "WATCH (횡보장 커버드콜 선방)",
+      "action": "단기 프리미엄 방어 관찰 — 누적 총수익 우위 유지 시까지 코어 편입 보류"
+    }
+  ],
+  "early_warnings": [
+    {
+      "ticker": "0025N0",
+      "name": "TIGER TDF2045 적격",
+      "flags": "동종 우위 대안 출현",
+      "verdict": "SWAP_CANDIDATE (교체 검토)"
+    }
+  ]
+}
