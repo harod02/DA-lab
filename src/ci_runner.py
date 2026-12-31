@@ -123,43 +123,57 @@ def main() -> None:
     live_summary = SIM_DIR / "live_2027_summary.csv"
     live_daily = SIM_DIR / "live_2027_daily_nav.csv"
     live_holdings = SIM_DIR / "live_2027_holdings.csv"
-    if not live_summary.exists():
-        print("[ci_runner] Live 2027+ trading data is not yet available (pre-2027 market open). Exiting cleanly.")
-        _write_github_output({"executed": "false"})
-        return
+    use_rehearsal = False
 
-    # 3. Generate live simulation performance chart
-    print("\n[ci_runner] Step 3/4: Updating live simulation performance chart...")
-    generate_simulation_charts(is_live=True)
-    chart_path = Path(__file__).resolve().parent.parent / "data" / "charts" / "06_live_2027_paper_tracking.png"
+    if not live_summary.exists():
+        if args.force:
+            print("[ci_runner] Pre-2027 manual test detected (--force): running 2026 dress-rehearsal for end-to-end verification...")
+            run_simulation_suite(mode="dress-rehearsal")
+            live_summary = SIM_DIR / "rehearsal_2026_summary.csv"
+            live_daily = SIM_DIR / "rehearsal_2026_daily_nav.csv"
+            live_holdings = SIM_DIR / "rehearsal_2026_holdings.csv"
+            windows["cum_start"] = "2026-01-01"
+            use_rehearsal = True
+        else:
+            print("[ci_runner] Live 2027+ trading data is not yet available (pre-2027 market open). Exiting cleanly.")
+            _write_github_output({"executed": "false"})
+            return
+
+    # 3. Generate simulation performance chart
+    print("\n[ci_runner] Step 3/4: Updating simulation performance chart...")
+    generate_simulation_charts(is_live=not use_rehearsal)
+    chart_name = "06_paper_trading_2026_rehearsal.png" if use_rehearsal else "06_live_2027_paper_tracking.png"
+    chart_path = Path(__file__).resolve().parent.parent / "data" / "charts" / chart_name
 
     # 4. Run monthly analysis (always) + quarterly official review (if quarterly task)
-    print(f"\n[ci_runner] Step 4/4: Running {args.task} evaluation report...")
+    print(f"\n[ci_runner] Step 4/4: Running {args.task} evaluation report (rehearsal={use_rehearsal})...")
+    m_label = f"{windows['month_label']}_test" if use_rehearsal else windows["month_label"]
     monthly_report = generate_monthly_analysis(
-        month_label=windows["month_label"],
+        month_label=m_label,
         summary_csv=live_summary,
         daily_nav_csv=live_daily,
         holdings_csv=live_holdings,
         m_start=windows["m_start"],
         m_end=windows["m_end"],
         cum_start=windows["cum_start"],
-        is_dress_rehearsal=False,
+        is_dress_rehearsal=use_rehearsal,
     )
 
     primary_report = monthly_report
-    period_label = windows["month_label"]
+    period_label = m_label
     if args.task == "quarterly":
+        q_label = f"{windows['quarter_label']}_test" if use_rehearsal else windows["quarter_label"]
         primary_report = generate_quarterly_review(
-            period_label=windows["quarter_label"],
+            period_label=q_label,
             summary_csv=live_summary,
             daily_nav_csv=live_daily,
             holdings_csv=live_holdings,
             q_start=windows["q_start"],
             q_end=windows["q_end"],
             cum_start=windows["cum_start"],
-            is_dress_rehearsal=False,
+            is_dress_rehearsal=use_rehearsal,
         )
-        period_label = windows["quarter_label"]
+        period_label = q_label
 
     _write_github_output(
         {
