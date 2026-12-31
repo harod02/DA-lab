@@ -1,0 +1,7 @@
+{
+  "strategy_version": "v1.0-2027H1",
+  "status": "READY_FOR_2027_01_LAUNCH",
+  "checked_at": "2026-12-31T04:50:11.517864",
+  "latest_market_date": "2026-12-30",
+  "message": "2027년 1월 첫 거래일 개장 전입니다. 2027-01 개장 이후 `python -m src.paper_portfolio --mode live`를 실행하면 실제 체결·수익률 원장이 자동 누적됩니다."
+}

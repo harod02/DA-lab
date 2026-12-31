@@ -1,0 +1,388 @@
+﻿date,model_id,account,event,ticker,name,qty,price_krw,amount_krw,wht_krw,note
+2026-01-02,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,11,24925.0,274175.0,0.0,월 적립식 정기매수
+2026-01-02,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,4,27990.0,111960.0,0.0,월 적립식 정기매수
+2026-01-02,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,7,12705.0,88935.0,0.0,월 적립식 정기매수
+2026-01-02,Model_A_CoreGrowth,pension_savings,CASH_SWEEP_BUY,458730,TIGER 미국배당다우존스,1,12705.0,12705.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-01-02,Model_A_CoreGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,5,24925.0,124625.0,0.0,월 적립식 정기매수
+2026-01-02,Model_A_CoreGrowth,irp,MONTHLY_BUY,438080,ACE 미국S&P500미국채혼합50액티브,5,13770.0,68850.0,0.0,월 적립식 정기매수
+2026-01-02,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,438080,ACE 미국S&P500미국채혼합50액티브,1,13770.0,13770.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-01-02,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,24925.0,24925.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-01-29,Model_A_CoreGrowth,pension_savings,DIVIDEND,360200,ACE 미국S&P500,11,65.0,608.0,107.0,"분배금 수령(세전 715원, 외납세 107원)"
+2026-01-29,Model_A_CoreGrowth,pension_savings,DIVIDEND,367380,ACE 미국나스닥100,4,38.0,129.0,23.0,"분배금 수령(세전 152원, 외납세 23원)"
+2026-01-29,Model_A_CoreGrowth,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,8,32.0,218.0,38.0,"분배금 수령(세전 256원, 외납세 38원)"
+2026-01-29,Model_A_CoreGrowth,irp,DIVIDEND,360200,ACE 미국S&P500,6,65.0,332.0,58.0,"분배금 수령(세전 390원, 외납세 58원)"
+2026-02-02,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,11,25120.0,276320.0,0.0,월 적립식 정기매수
+2026-02-02,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,5,28010.0,140050.0,0.0,월 적립식 정기매수
+2026-02-02,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,6,13680.0,82080.0,0.0,월 적립식 정기매수
+2026-02-02,Model_A_CoreGrowth,pension_savings,CASH_SWEEP_BUY,458730,TIGER 미국배당다우존스,1,13680.0,13680.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-02-02,Model_A_CoreGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,4,25120.0,100480.0,0.0,월 적립식 정기매수
+2026-02-02,Model_A_CoreGrowth,irp,MONTHLY_BUY,148020,RISE 200,1,73335.0,73335.0,0.0,월 적립식 정기매수
+2026-02-02,Model_A_CoreGrowth,irp,MONTHLY_BUY,438080,ACE 미국S&P500미국채혼합50액티브,4,13960.0,55840.0,0.0,월 적립식 정기매수
+2026-02-02,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,438080,ACE 미국S&P500미국채혼합50액티브,1,13960.0,13960.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-02-26,Model_A_CoreGrowth,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,15,38.0,484.0,86.0,"분배금 수령(세전 570원, 외납세 86원)"
+2026-03-03,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,11,25075.0,275825.0,0.0,월 적립식 정기매수
+2026-03-03,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,4,27625.0,110500.0,0.0,월 적립식 정기매수
+2026-03-03,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,5,14680.0,73400.0,0.0,월 적립식 정기매수
+2026-03-03,Model_A_CoreGrowth,pension_savings,CASH_SWEEP_BUY,367380,ACE 미국나스닥100,1,27625.0,27625.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-03-03,Model_A_CoreGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,5,25075.0,125375.0,0.0,월 적립식 정기매수
+2026-03-03,Model_A_CoreGrowth,irp,MONTHLY_BUY,438080,ACE 미국S&P500미국채혼합50액티브,5,13905.0,69525.0,0.0,월 적립식 정기매수
+2026-03-03,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,438080,ACE 미국S&P500미국채혼합50액티브,1,13905.0,13905.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-03-03,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,25075.0,25075.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-03-30,Model_A_CoreGrowth,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,20,36.0,612.0,108.0,"분배금 수령(세전 720원, 외납세 108원)"
+2026-04-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,11,24760.0,272360.0,0.0,월 적립식 정기매수
+2026-04-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,4,27400.0,109600.0,0.0,월 적립식 정기매수
+2026-04-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,7,14735.0,103145.0,0.0,월 적립식 정기매수
+2026-04-01,Model_A_CoreGrowth,pension_savings,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,24760.0,24760.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-04-01,Model_A_CoreGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,4,24760.0,99040.0,0.0,월 적립식 정기매수
+2026-04-01,Model_A_CoreGrowth,irp,MONTHLY_BUY,148020,RISE 200,1,82910.0,82910.0,0.0,월 적립식 정기매수
+2026-04-01,Model_A_CoreGrowth,irp,MONTHLY_BUY,438080,ACE 미국S&P500미국채혼합50액티브,4,14040.0,56160.0,0.0,월 적립식 정기매수
+2026-04-01,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,24760.0,24760.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-04-01,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,438080,ACE 미국S&P500미국채혼합50액티브,1,14040.0,14040.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-04-29,Model_A_CoreGrowth,pension_savings,DIVIDEND,360200,ACE 미국S&P500,45,62.0,2372.0,418.0,"분배금 수령(세전 2,790원, 외납세 418원)"
+2026-04-29,Model_A_CoreGrowth,pension_savings,DIVIDEND,367380,ACE 미국나스닥100,18,40.0,612.0,108.0,"분배금 수령(세전 720원, 외납세 108원)"
+2026-04-29,Model_A_CoreGrowth,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,27,33.0,757.0,134.0,"분배금 수령(세전 891원, 외납세 134원)"
+2026-04-29,Model_A_CoreGrowth,irp,DIVIDEND,360200,ACE 미국S&P500,21,62.0,1107.0,195.0,"분배금 수령(세전 1,302원, 외납세 195원)"
+2026-04-29,Model_A_CoreGrowth,irp,DIVIDEND,148020,RISE 200,2,580.0,1160.0,0.0,"분배금 수령(세전 1,160원, 외납세 0원)"
+2026-05-04,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,10,26550.0,265500.0,0.0,월 적립식 정기매수
+2026-05-04,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,3,30960.0,92880.0,0.0,월 적립식 정기매수
+2026-05-04,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,8,14845.0,118760.0,0.0,월 적립식 정기매수
+2026-05-04,Model_A_CoreGrowth,pension_savings,CASH_SWEEP_BUY,367380,ACE 미국나스닥100,1,30960.0,30960.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-05-04,Model_A_CoreGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,4,26550.0,106200.0,0.0,월 적립식 정기매수
+2026-05-04,Model_A_CoreGrowth,irp,MONTHLY_BUY,438080,ACE 미국S&P500미국채혼합50액티브,6,14405.0,86430.0,0.0,월 적립식 정기매수
+2026-05-04,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,26550.0,26550.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-05-04,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,438080,ACE 미국S&P500미국채혼합50액티브,1,14405.0,14405.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-05-28,Model_A_CoreGrowth,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,35,36.0,1071.0,189.0,"분배금 수령(세전 1,260원, 외납세 189원)"
+2026-06-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,9,28670.0,258030.0,0.0,월 적립식 정기매수
+2026-06-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,2,34950.0,69900.0,0.0,월 적립식 정기매수
+2026-06-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,8,15450.0,123600.0,0.0,월 적립식 정기매수
+2026-06-01,Model_A_CoreGrowth,pension_savings,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,28670.0,28670.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-06-01,Model_A_CoreGrowth,pension_savings,CASH_SWEEP_BUY,458730,TIGER 미국배당다우존스,1,15450.0,15450.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-06-01,Model_A_CoreGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,4,28670.0,114680.0,0.0,월 적립식 정기매수
+2026-06-01,Model_A_CoreGrowth,irp,MONTHLY_BUY,438080,ACE 미국S&P500미국채혼합50액티브,5,15165.0,75825.0,0.0,월 적립식 정기매수
+2026-06-01,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,28670.0,28670.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-06-01,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,438080,ACE 미국S&P500미국채혼합50액티브,1,15165.0,15165.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-06-29,Model_A_CoreGrowth,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,44,45.0,1683.0,297.0,"분배금 수령(세전 1,980원, 외납세 297원)"
+2026-07-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,9,29150.0,262350.0,0.0,월 적립식 정기매수
+2026-07-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,3,35700.0,107100.0,0.0,월 적립식 정기매수
+2026-07-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,6,15670.0,94020.0,0.0,월 적립식 정기매수
+2026-07-01,Model_A_CoreGrowth,pension_savings,CASH_SWEEP_BUY,367380,ACE 미국나스닥100,1,35700.0,35700.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-07-01,Model_A_CoreGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,3,29150.0,87450.0,0.0,월 적립식 정기매수
+2026-07-01,Model_A_CoreGrowth,irp,MONTHLY_BUY,438080,ACE 미국S&P500미국채혼합50액티브,3,15570.0,46710.0,0.0,월 적립식 정기매수
+2026-07-01,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,148020,RISE 200,1,135625.0,135625.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-07-01,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,438080,ACE 미국S&P500미국채혼합50액티브,1,15570.0,15570.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-07-30,Model_A_CoreGrowth,pension_savings,DIVIDEND,360200,ACE 미국S&P500,74,66.0,4151.0,733.0,"분배금 수령(세전 4,884원, 외납세 733원)"
+2026-07-30,Model_A_CoreGrowth,pension_savings,DIVIDEND,367380,ACE 미국나스닥100,28,45.0,1071.0,189.0,"분배금 수령(세전 1,260원, 외납세 189원)"
+2026-07-30,Model_A_CoreGrowth,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,50,37.0,1572.0,278.0,"분배금 수령(세전 1,850원, 외납세 278원)"
+2026-07-30,Model_A_CoreGrowth,irp,DIVIDEND,360200,ACE 미국S&P500,34,66.0,1907.0,337.0,"분배금 수령(세전 2,244원, 외납세 337원)"
+2026-07-30,Model_A_CoreGrowth,irp,DIVIDEND,148020,RISE 200,3,120.0,360.0,0.0,"분배금 수령(세전 360원, 외납세 0원)"
+2026-08-03,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,10,26980.0,269800.0,0.0,월 적립식 정기매수
+2026-08-03,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,5,30985.0,154925.0,0.0,월 적립식 정기매수
+2026-08-03,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,4,15170.0,60680.0,0.0,월 적립식 정기매수
+2026-08-03,Model_A_CoreGrowth,pension_savings,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,26980.0,26980.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-08-03,Model_A_CoreGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,3,26980.0,80940.0,0.0,월 적립식 정기매수
+2026-08-03,Model_A_CoreGrowth,irp,MONTHLY_BUY,148020,RISE 200,1,99975.0,99975.0,0.0,월 적립식 정기매수
+2026-08-03,Model_A_CoreGrowth,irp,MONTHLY_BUY,438080,ACE 미국S&P500미국채혼합50액티브,3,14385.0,43155.0,0.0,월 적립식 정기매수
+2026-08-03,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,26980.0,26980.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-08-28,Model_A_CoreGrowth,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,54,30.0,1377.0,243.0,"분배금 수령(세전 1,620원, 외납세 243원)"
+2026-09-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,10,26445.0,264450.0,0.0,월 적립식 정기매수
+2026-09-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,4,30730.0,122920.0,0.0,월 적립식 정기매수
+2026-09-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,6,15100.0,90600.0,0.0,월 적립식 정기매수
+2026-09-01,Model_A_CoreGrowth,pension_savings,CASH_SWEEP_BUY,458730,TIGER 미국배당다우존스,1,15100.0,15100.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-09-01,Model_A_CoreGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,5,26445.0,132225.0,0.0,월 적립식 정기매수
+2026-09-01,Model_A_CoreGrowth,irp,MONTHLY_BUY,438080,ACE 미국S&P500미국채혼합50액티브,7,13970.0,97790.0,0.0,월 적립식 정기매수
+2026-09-01,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,26445.0,26445.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-09-29,Model_A_CoreGrowth,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,61,39.0,2022.0,357.0,"분배금 수령(세전 2,379원, 외납세 357원)"
+2026-10-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,10,26255.0,262550.0,0.0,월 적립식 정기매수
+2026-10-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,2,31910.0,63820.0,0.0,월 적립식 정기매수
+2026-10-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,10,14020.0,140200.0,0.0,월 적립식 정기매수
+2026-10-01,Model_A_CoreGrowth,pension_savings,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,26255.0,26255.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-10-01,Model_A_CoreGrowth,pension_savings,CASH_SWEEP_BUY,458730,TIGER 미국배당다우존스,1,14020.0,14020.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-10-01,Model_A_CoreGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,4,26255.0,105020.0,0.0,월 적립식 정기매수
+2026-10-01,Model_A_CoreGrowth,irp,MONTHLY_BUY,438080,ACE 미국S&P500미국채혼합50액티브,6,13835.0,83010.0,0.0,월 적립식 정기매수
+2026-10-01,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,26255.0,26255.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-10-01,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,438080,ACE 미국S&P500미국채혼합50액티브,1,13835.0,13835.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-10-29,Model_A_CoreGrowth,pension_savings,DIVIDEND,360200,ACE 미국S&P500,106,59.0,5316.0,938.0,"분배금 수령(세전 6,254원, 외납세 938원)"
+2026-10-29,Model_A_CoreGrowth,pension_savings,DIVIDEND,367380,ACE 미국나스닥100,39,37.0,1227.0,216.0,"분배금 수령(세전 1,443원, 외납세 216원)"
+2026-10-29,Model_A_CoreGrowth,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,72,35.0,2142.0,378.0,"분배금 수령(세전 2,520원, 외납세 378원)"
+2026-10-29,Model_A_CoreGrowth,irp,DIVIDEND,360200,ACE 미국S&P500,49,59.0,2457.0,434.0,"분배금 수령(세전 2,891원, 외납세 434원)"
+2026-10-29,Model_A_CoreGrowth,irp,DIVIDEND,148020,RISE 200,4,600.0,2400.0,0.0,"분배금 수령(세전 2,400원, 외납세 0원)"
+2026-11-02,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,11,25640.0,282040.0,0.0,월 적립식 정기매수
+2026-11-02,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,7,29265.0,204855.0,0.0,월 적립식 정기매수
+2026-11-02,Model_A_CoreGrowth,pension_savings,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,25640.0,25640.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-11-02,Model_A_CoreGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,3,25640.0,76920.0,0.0,월 적립식 정기매수
+2026-11-02,Model_A_CoreGrowth,irp,MONTHLY_BUY,148020,RISE 200,1,93195.0,93195.0,0.0,월 적립식 정기매수
+2026-11-02,Model_A_CoreGrowth,irp,MONTHLY_BUY,438080,ACE 미국S&P500미국채혼합50액티브,2,13660.0,27320.0,0.0,월 적립식 정기매수
+2026-11-02,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,438080,ACE 미국S&P500미국채혼합50액티브,1,13660.0,13660.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-11-02,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,25640.0,25640.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-11-27,Model_A_CoreGrowth,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,72,30.0,1836.0,324.0,"분배금 수령(세전 2,160원, 외납세 324원)"
+2026-12-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,10,24410.0,244100.0,0.0,월 적립식 정기매수
+2026-12-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,6,27250.0,163500.0,0.0,월 적립식 정기매수
+2026-12-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,4,14825.0,59300.0,0.0,월 적립식 정기매수
+2026-12-01,Model_A_CoreGrowth,pension_savings,CASH_SWEEP_BUY,458730,TIGER 미국배당다우존스,1,14825.0,14825.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-12-01,Model_A_CoreGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,4,24410.0,97640.0,0.0,월 적립식 정기매수
+2026-12-01,Model_A_CoreGrowth,irp,MONTHLY_BUY,148020,RISE 200,1,83375.0,83375.0,0.0,월 적립식 정기매수
+2026-12-01,Model_A_CoreGrowth,irp,MONTHLY_BUY,438080,ACE 미국S&P500미국채혼합50액티브,4,13265.0,53060.0,0.0,월 적립식 정기매수
+2026-12-01,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,24410.0,24410.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-12-01,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,438080,ACE 미국S&P500미국채혼합50액티브,1,13265.0,13265.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-12-29,Model_A_CoreGrowth,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,77,35.0,2291.0,404.0,"분배금 수령(세전 2,695원, 외납세 404원)"
+2026-12-29,Model_A_CoreGrowth,irp,DIVIDEND,438080,ACE 미국S&P500미국채혼합50액티브,64,310.0,16864.0,2976.0,"분배금 수령(세전 19,840원, 외납세 2,976원)"
+2026-01-02,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,9,24925.0,224325.0,0.0,월 적립식 정기매수
+2026-01-02,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,9,12705.0,114345.0,0.0,월 적립식 정기매수
+2026-01-02,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,148020,RISE 200,1,63195.0,63195.0,0.0,월 적립식 정기매수
+2026-01-02,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,161510,PLUS 고배당주,3,21175.0,63525.0,0.0,월 적립식 정기매수
+2026-01-02,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,161510,PLUS 고배당주,1,21175.0,21175.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-01-02,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,458730,TIGER 미국배당다우존스,1,12705.0,12705.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-01-02,Model_B_BalancedSharpe,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,3,27990.0,83970.0,0.0,월 적립식 정기매수
+2026-01-02,Model_B_BalancedSharpe,irp,MONTHLY_BUY,360200,ACE 미국S&P500,3,24925.0,74775.0,0.0,월 적립식 정기매수
+2026-01-02,Model_B_BalancedSharpe,irp,MONTHLY_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,2,14590.0,29180.0,0.0,월 적립식 정기매수
+2026-01-02,Model_B_BalancedSharpe,irp,CASH_SWEEP_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,1,14590.0,14590.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-01-29,Model_B_BalancedSharpe,pension_savings,DIVIDEND,360200,ACE 미국S&P500,9,65.0,497.0,88.0,"분배금 수령(세전 585원, 외납세 88원)"
+2026-01-29,Model_B_BalancedSharpe,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,10,32.0,272.0,48.0,"분배금 수령(세전 320원, 외납세 48원)"
+2026-01-29,Model_B_BalancedSharpe,pension_savings,DIVIDEND,148020,RISE 200,1,150.0,150.0,0.0,"분배금 수령(세전 150원, 외납세 0원)"
+2026-01-29,Model_B_BalancedSharpe,pension_savings,DIVIDEND,161510,PLUS 고배당주,4,86.0,344.0,0.0,"분배금 수령(세전 344원, 외납세 0원)"
+2026-01-29,Model_B_BalancedSharpe,irp,DIVIDEND,367380,ACE 미국나스닥100,3,38.0,97.0,17.0,"분배금 수령(세전 114원, 외납세 17원)"
+2026-01-29,Model_B_BalancedSharpe,irp,DIVIDEND,360200,ACE 미국S&P500,3,65.0,166.0,29.0,"분배금 수령(세전 195원, 외납세 29원)"
+2026-02-02,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,9,25120.0,226080.0,0.0,월 적립식 정기매수
+2026-02-02,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,8,13680.0,109440.0,0.0,월 적립식 정기매수
+2026-02-02,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,148020,RISE 200,1,73335.0,73335.0,0.0,월 적립식 정기매수
+2026-02-02,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,161510,PLUS 고배당주,2,23630.0,47260.0,0.0,월 적립식 정기매수
+2026-02-02,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,161510,PLUS 고배당주,1,23630.0,23630.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-02-02,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,458730,TIGER 미국배당다우존스,1,13680.0,13680.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-02-02,Model_B_BalancedSharpe,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,4,28010.0,112040.0,0.0,월 적립식 정기매수
+2026-02-02,Model_B_BalancedSharpe,irp,MONTHLY_BUY,360200,ACE 미국S&P500,2,25120.0,50240.0,0.0,월 적립식 정기매수
+2026-02-02,Model_B_BalancedSharpe,irp,MONTHLY_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,2,14690.0,29380.0,0.0,월 적립식 정기매수
+2026-02-02,Model_B_BalancedSharpe,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,25120.0,25120.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-02-02,Model_B_BalancedSharpe,irp,CASH_SWEEP_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,1,14690.0,14690.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-02-26,Model_B_BalancedSharpe,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,19,38.0,614.0,108.0,"분배금 수령(세전 722원, 외납세 108원)"
+2026-02-26,Model_B_BalancedSharpe,pension_savings,DIVIDEND,161510,PLUS 고배당주,7,86.0,602.0,0.0,"분배금 수령(세전 602원, 외납세 0원)"
+2026-03-03,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,10,25075.0,250750.0,0.0,월 적립식 정기매수
+2026-03-03,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,8,14680.0,117440.0,0.0,월 적립식 정기매수
+2026-03-03,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,161510,PLUS 고배당주,1,27560.0,27560.0,0.0,월 적립식 정기매수
+2026-03-03,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,148020,RISE 200,1,87355.0,87355.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-03-03,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,25075.0,25075.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-03-03,Model_B_BalancedSharpe,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,3,27625.0,82875.0,0.0,월 적립식 정기매수
+2026-03-03,Model_B_BalancedSharpe,irp,MONTHLY_BUY,360200,ACE 미국S&P500,2,25075.0,50150.0,0.0,월 적립식 정기매수
+2026-03-03,Model_B_BalancedSharpe,irp,MONTHLY_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,1,14600.0,14600.0,0.0,월 적립식 정기매수
+2026-03-03,Model_B_BalancedSharpe,irp,MONTHLY_BUY,471230,KODEX 국고채10년액티브,1,107805.0,107805.0,0.0,월 적립식 정기매수
+2026-03-03,Model_B_BalancedSharpe,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,25075.0,25075.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-03-03,Model_B_BalancedSharpe,irp,CASH_SWEEP_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,1,14600.0,14600.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-03-30,Model_B_BalancedSharpe,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,27,36.0,826.0,146.0,"분배금 수령(세전 972원, 외납세 146원)"
+2026-03-30,Model_B_BalancedSharpe,pension_savings,DIVIDEND,161510,PLUS 고배당주,8,86.0,688.0,0.0,"분배금 수령(세전 688원, 외납세 0원)"
+2026-04-01,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,8,24760.0,198080.0,0.0,월 적립식 정기매수
+2026-04-01,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,8,14735.0,117880.0,0.0,월 적립식 정기매수
+2026-04-01,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,161510,PLUS 고배당주,4,25830.0,103320.0,0.0,월 적립식 정기매수
+2026-04-01,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,148020,RISE 200,1,82910.0,82910.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-04-01,Model_B_BalancedSharpe,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,4,27400.0,109600.0,0.0,월 적립식 정기매수
+2026-04-01,Model_B_BalancedSharpe,irp,MONTHLY_BUY,360200,ACE 미국S&P500,3,24760.0,74280.0,0.0,월 적립식 정기매수
+2026-04-01,Model_B_BalancedSharpe,irp,MONTHLY_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,2,14780.0,29560.0,0.0,월 적립식 정기매수
+2026-04-01,Model_B_BalancedSharpe,irp,CASH_SWEEP_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,1,14780.0,14780.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-04-29,Model_B_BalancedSharpe,pension_savings,DIVIDEND,360200,ACE 미국S&P500,37,62.0,1950.0,344.0,"분배금 수령(세전 2,294원, 외납세 344원)"
+2026-04-29,Model_B_BalancedSharpe,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,35,33.0,982.0,173.0,"분배금 수령(세전 1,155원, 외납세 173원)"
+2026-04-29,Model_B_BalancedSharpe,pension_savings,DIVIDEND,148020,RISE 200,4,580.0,2320.0,0.0,"분배금 수령(세전 2,320원, 외납세 0원)"
+2026-04-29,Model_B_BalancedSharpe,pension_savings,DIVIDEND,161510,PLUS 고배당주,12,86.0,1032.0,0.0,"분배금 수령(세전 1,032원, 외납세 0원)"
+2026-04-29,Model_B_BalancedSharpe,irp,DIVIDEND,367380,ACE 미국나스닥100,14,40.0,476.0,84.0,"분배금 수령(세전 560원, 외납세 84원)"
+2026-04-29,Model_B_BalancedSharpe,irp,DIVIDEND,360200,ACE 미국S&P500,12,62.0,632.0,112.0,"분배금 수령(세전 744원, 외납세 112원)"
+2026-05-04,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,9,26550.0,238950.0,0.0,월 적립식 정기매수
+2026-05-04,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,11,14845.0,163295.0,0.0,월 적립식 정기매수
+2026-05-04,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,161510,PLUS 고배당주,2,27640.0,55280.0,0.0,월 적립식 정기매수
+2026-05-04,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,161510,PLUS 고배당주,1,27640.0,27640.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-05-04,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,458730,TIGER 미국배당다우존스,1,14845.0,14845.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-05-04,Model_B_BalancedSharpe,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,3,30960.0,92880.0,0.0,월 적립식 정기매수
+2026-05-04,Model_B_BalancedSharpe,irp,MONTHLY_BUY,360200,ACE 미국S&P500,2,26550.0,53100.0,0.0,월 적립식 정기매수
+2026-05-04,Model_B_BalancedSharpe,irp,MONTHLY_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,1,15580.0,15580.0,0.0,월 적립식 정기매수
+2026-05-04,Model_B_BalancedSharpe,irp,CASH_SWEEP_BUY,471230,KODEX 국고채10년액티브,1,105740.0,105740.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-05-04,Model_B_BalancedSharpe,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,26550.0,26550.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-05-28,Model_B_BalancedSharpe,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,47,36.0,1438.0,254.0,"분배금 수령(세전 1,692원, 외납세 254원)"
+2026-05-28,Model_B_BalancedSharpe,pension_savings,DIVIDEND,161510,PLUS 고배당주,15,86.0,1290.0,0.0,"분배금 수령(세전 1,290원, 외납세 0원)"
+2026-06-01,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,8,28670.0,229360.0,0.0,월 적립식 정기매수
+2026-06-01,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,9,15450.0,139050.0,0.0,월 적립식 정기매수
+2026-06-01,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,161510,PLUS 고배당주,4,26950.0,107800.0,0.0,월 적립식 정기매수
+2026-06-01,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,28670.0,28670.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-06-01,Model_B_BalancedSharpe,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,2,34950.0,69900.0,0.0,월 적립식 정기매수
+2026-06-01,Model_B_BalancedSharpe,irp,MONTHLY_BUY,360200,ACE 미국S&P500,2,28670.0,57340.0,0.0,월 적립식 정기매수
+2026-06-01,Model_B_BalancedSharpe,irp,MONTHLY_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,3,16780.0,50340.0,0.0,월 적립식 정기매수
+2026-06-01,Model_B_BalancedSharpe,irp,CASH_SWEEP_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,1,16780.0,16780.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-06-29,Model_B_BalancedSharpe,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,56,45.0,2142.0,378.0,"분배금 수령(세전 2,520원, 외납세 378원)"
+2026-06-29,Model_B_BalancedSharpe,pension_savings,DIVIDEND,161510,PLUS 고배당주,19,86.0,1634.0,0.0,"분배금 수령(세전 1,634원, 외납세 0원)"
+2026-07-01,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,6,29150.0,174900.0,0.0,월 적립식 정기매수
+2026-07-01,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,7,15670.0,109690.0,0.0,월 적립식 정기매수
+2026-07-01,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,161510,PLUS 고배당주,5,24260.0,121300.0,0.0,월 적립식 정기매수
+2026-07-01,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,29150.0,29150.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-07-01,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,161510,PLUS 고배당주,1,24260.0,24260.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-07-01,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,458730,TIGER 미국배당다우존스,1,15670.0,15670.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-07-01,Model_B_BalancedSharpe,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,3,35700.0,107100.0,0.0,월 적립식 정기매수
+2026-07-01,Model_B_BalancedSharpe,irp,MONTHLY_BUY,360200,ACE 미국S&P500,3,29150.0,87450.0,0.0,월 적립식 정기매수
+2026-07-01,Model_B_BalancedSharpe,irp,MONTHLY_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,1,17260.0,17260.0,0.0,월 적립식 정기매수
+2026-07-01,Model_B_BalancedSharpe,irp,CASH_SWEEP_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,1,17260.0,17260.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-07-30,Model_B_BalancedSharpe,pension_savings,DIVIDEND,360200,ACE 미국S&P500,62,66.0,3478.0,614.0,"분배금 수령(세전 4,092원, 외납세 614원)"
+2026-07-30,Model_B_BalancedSharpe,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,64,37.0,2013.0,355.0,"분배금 수령(세전 2,368원, 외납세 355원)"
+2026-07-30,Model_B_BalancedSharpe,pension_savings,DIVIDEND,148020,RISE 200,4,120.0,480.0,0.0,"분배금 수령(세전 480원, 외납세 0원)"
+2026-07-30,Model_B_BalancedSharpe,pension_savings,DIVIDEND,161510,PLUS 고배당주,25,103.0,2575.0,0.0,"분배금 수령(세전 2,575원, 외납세 0원)"
+2026-07-30,Model_B_BalancedSharpe,irp,DIVIDEND,367380,ACE 미국나스닥100,22,45.0,842.0,148.0,"분배금 수령(세전 990원, 외납세 148원)"
+2026-07-30,Model_B_BalancedSharpe,irp,DIVIDEND,360200,ACE 미국S&P500,20,66.0,1122.0,198.0,"분배금 수령(세전 1,320원, 외납세 198원)"
+2026-08-03,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,7,26980.0,188860.0,0.0,월 적립식 정기매수
+2026-08-03,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,5,15170.0,75850.0,0.0,월 적립식 정기매수
+2026-08-03,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,148020,RISE 200,2,99975.0,199950.0,0.0,월 적립식 정기매수
+2026-08-03,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,161510,PLUS 고배당주,1,24120.0,24120.0,0.0,월 적립식 정기매수
+2026-08-03,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,26980.0,26980.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-08-03,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,161510,PLUS 고배당주,1,24120.0,24120.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-08-03,Model_B_BalancedSharpe,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,4,30985.0,123940.0,0.0,월 적립식 정기매수
+2026-08-03,Model_B_BalancedSharpe,irp,MONTHLY_BUY,360200,ACE 미국S&P500,2,26980.0,53960.0,0.0,월 적립식 정기매수
+2026-08-03,Model_B_BalancedSharpe,irp,MONTHLY_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,1,15450.0,15450.0,0.0,월 적립식 정기매수
+2026-08-03,Model_B_BalancedSharpe,irp,CASH_SWEEP_BUY,471230,KODEX 국고채10년액티브,1,104060.0,104060.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-08-03,Model_B_BalancedSharpe,irp,CASH_SWEEP_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,1,15450.0,15450.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-08-28,Model_B_BalancedSharpe,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,69,30.0,1760.0,310.0,"분배금 수령(세전 2,070원, 외납세 310원)"
+2026-08-28,Model_B_BalancedSharpe,pension_savings,DIVIDEND,161510,PLUS 고배당주,27,103.0,2781.0,0.0,"분배금 수령(세전 2,781원, 외납세 0원)"
+2026-09-01,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,10,26445.0,264450.0,0.0,월 적립식 정기매수
+2026-09-01,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,9,15100.0,135900.0,0.0,월 적립식 정기매수
+2026-09-01,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,161510,PLUS 고배당주,1,25610.0,25610.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-09-01,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,26445.0,26445.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-09-01,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,458730,TIGER 미국배당다우존스,1,15100.0,15100.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-09-01,Model_B_BalancedSharpe,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,3,30730.0,92190.0,0.0,월 적립식 정기매수
+2026-09-01,Model_B_BalancedSharpe,irp,MONTHLY_BUY,360200,ACE 미국S&P500,3,26445.0,79335.0,0.0,월 적립식 정기매수
+2026-09-01,Model_B_BalancedSharpe,irp,MONTHLY_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,2,15075.0,30150.0,0.0,월 적립식 정기매수
+2026-09-01,Model_B_BalancedSharpe,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,26445.0,26445.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-09-01,Model_B_BalancedSharpe,irp,CASH_SWEEP_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,1,15075.0,15075.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-09-29,Model_B_BalancedSharpe,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,79,39.0,2619.0,462.0,"분배금 수령(세전 3,081원, 외납세 462원)"
+2026-09-29,Model_B_BalancedSharpe,pension_savings,DIVIDEND,161510,PLUS 고배당주,28,103.0,2884.0,0.0,"분배금 수령(세전 2,884원, 외납세 0원)"
+2026-10-01,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,6,26255.0,157530.0,0.0,월 적립식 정기매수
+2026-10-01,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,12,14020.0,168240.0,0.0,월 적립식 정기매수
+2026-10-01,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,161510,PLUS 고배당주,3,24315.0,72945.0,0.0,월 적립식 정기매수
+2026-10-01,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,148020,RISE 200,1,112325.0,112325.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-10-01,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,26255.0,26255.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-10-01,Model_B_BalancedSharpe,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,2,31910.0,63820.0,0.0,월 적립식 정기매수
+2026-10-01,Model_B_BalancedSharpe,irp,MONTHLY_BUY,360200,ACE 미국S&P500,3,26255.0,78765.0,0.0,월 적립식 정기매수
+2026-10-01,Model_B_BalancedSharpe,irp,MONTHLY_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,1,15300.0,15300.0,0.0,월 적립식 정기매수
+2026-10-01,Model_B_BalancedSharpe,irp,CASH_SWEEP_BUY,471230,KODEX 국고채10년액티브,1,103380.0,103380.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-10-29,Model_B_BalancedSharpe,pension_savings,DIVIDEND,360200,ACE 미국S&P500,88,59.0,4413.0,779.0,"분배금 수령(세전 5,192원, 외납세 779원)"
+2026-10-29,Model_B_BalancedSharpe,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,91,35.0,2707.0,478.0,"분배금 수령(세전 3,185원, 외납세 478원)"
+2026-10-29,Model_B_BalancedSharpe,pension_savings,DIVIDEND,148020,RISE 200,7,600.0,4200.0,0.0,"분배금 수령(세전 4,200원, 외납세 0원)"
+2026-10-29,Model_B_BalancedSharpe,pension_savings,DIVIDEND,161510,PLUS 고배당주,31,103.0,3193.0,0.0,"분배금 수령(세전 3,193원, 외납세 0원)"
+2026-10-29,Model_B_BalancedSharpe,irp,DIVIDEND,367380,ACE 미국나스닥100,31,37.0,975.0,172.0,"분배금 수령(세전 1,147원, 외납세 172원)"
+2026-10-29,Model_B_BalancedSharpe,irp,DIVIDEND,360200,ACE 미국S&P500,29,59.0,1454.0,257.0,"분배금 수령(세전 1,711원, 외납세 257원)"
+2026-11-02,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,8,25640.0,205120.0,0.0,월 적립식 정기매수
+2026-11-02,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,148020,RISE 200,1,93195.0,93195.0,0.0,월 적립식 정기매수
+2026-11-02,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,161510,PLUS 고배당주,6,22240.0,133440.0,0.0,월 적립식 정기매수
+2026-11-02,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,25640.0,25640.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-11-02,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,161510,PLUS 고배당주,1,22240.0,22240.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-11-02,Model_B_BalancedSharpe,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,5,29265.0,146325.0,0.0,월 적립식 정기매수
+2026-11-02,Model_B_BalancedSharpe,irp,MONTHLY_BUY,360200,ACE 미국S&P500,2,25640.0,51280.0,0.0,월 적립식 정기매수
+2026-11-02,Model_B_BalancedSharpe,irp,MONTHLY_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,3,14625.0,43875.0,0.0,월 적립식 정기매수
+2026-11-02,Model_B_BalancedSharpe,irp,CASH_SWEEP_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,1,14625.0,14625.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-11-27,Model_B_BalancedSharpe,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,91,30.0,2320.0,410.0,"분배금 수령(세전 2,730원, 외납세 410원)"
+2026-11-27,Model_B_BalancedSharpe,pension_savings,DIVIDEND,161510,PLUS 고배당주,38,103.0,3914.0,0.0,"분배금 수령(세전 3,914원, 외납세 0원)"
+2026-12-01,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,9,24410.0,219690.0,0.0,월 적립식 정기매수
+2026-12-01,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,6,14825.0,88950.0,0.0,월 적립식 정기매수
+2026-12-01,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,148020,RISE 200,2,83375.0,166750.0,0.0,월 적립식 정기매수
+2026-12-01,Model_B_BalancedSharpe,pension_savings,MONTHLY_BUY,161510,PLUS 고배당주,1,21640.0,21640.0,0.0,월 적립식 정기매수
+2026-12-01,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,161510,PLUS 고배당주,1,21640.0,21640.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-12-01,Model_B_BalancedSharpe,pension_savings,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,24410.0,24410.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-12-01,Model_B_BalancedSharpe,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,5,27250.0,136250.0,0.0,월 적립식 정기매수
+2026-12-01,Model_B_BalancedSharpe,irp,MONTHLY_BUY,360200,ACE 미국S&P500,3,24410.0,73230.0,0.0,월 적립식 정기매수
+2026-12-01,Model_B_BalancedSharpe,irp,MONTHLY_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,2,14040.0,28080.0,0.0,월 적립식 정기매수
+2026-12-01,Model_B_BalancedSharpe,irp,CASH_SWEEP_BUY,438100,ACE 미국나스닥100미국채혼합50액티브,1,14040.0,14040.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-12-14,Model_B_BalancedSharpe,irp,DIVIDEND,471230,KODEX 국고채10년액티브,4,3314.0,13256.0,0.0,"분배금 수령(세전 13,256원, 외납세 0원)"
+2026-12-29,Model_B_BalancedSharpe,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,97,35.0,2886.0,509.0,"분배금 수령(세전 3,395원, 외납세 509원)"
+2026-12-29,Model_B_BalancedSharpe,pension_savings,DIVIDEND,161510,PLUS 고배당주,40,103.0,4120.0,0.0,"분배금 수령(세전 4,120원, 외납세 0원)"
+2026-12-29,Model_B_BalancedSharpe,irp,DIVIDEND,438100,ACE 미국나스닥100미국채혼합50액티브,31,309.0,8142.0,1437.0,"분배금 수령(세전 9,579원, 외납세 1,437원)"
+2026-01-02,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,10,24925.0,249250.0,0.0,월 적립식 정기매수
+2026-01-02,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,8,27990.0,223920.0,0.0,월 적립식 정기매수
+2026-01-02,Model_C_MaxGrowth,pension_savings,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,24925.0,24925.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-01-02,Model_C_MaxGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,4,24925.0,99700.0,0.0,월 적립식 정기매수
+2026-01-02,Model_C_MaxGrowth,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,2,27990.0,55980.0,0.0,월 적립식 정기매수
+2026-01-02,Model_C_MaxGrowth,irp,MONTHLY_BUY,0025N0,TIGER TDF2045 적격,6,11480.0,68880.0,0.0,월 적립식 정기매수
+2026-01-02,Model_C_MaxGrowth,irp,CASH_SWEEP_BUY,0025N0,TIGER TDF2045 적격,1,11480.0,11480.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-01-29,Model_C_MaxGrowth,pension_savings,DIVIDEND,360200,ACE 미국S&P500,11,65.0,608.0,107.0,"분배금 수령(세전 715원, 외납세 107원)"
+2026-01-29,Model_C_MaxGrowth,pension_savings,DIVIDEND,367380,ACE 미국나스닥100,8,38.0,258.0,46.0,"분배금 수령(세전 304원, 외납세 46원)"
+2026-01-29,Model_C_MaxGrowth,irp,DIVIDEND,360200,ACE 미국S&P500,4,65.0,221.0,39.0,"분배금 수령(세전 260원, 외납세 39원)"
+2026-01-29,Model_C_MaxGrowth,irp,DIVIDEND,367380,ACE 미국나스닥100,2,38.0,65.0,11.0,"분배금 수령(세전 76원, 외납세 11원)"
+2026-02-02,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,8,25120.0,200960.0,0.0,월 적립식 정기매수
+2026-02-02,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,9,28010.0,252090.0,0.0,월 적립식 정기매수
+2026-02-02,Model_C_MaxGrowth,pension_savings,CASH_SWEEP_BUY,367380,ACE 미국나스닥100,1,28010.0,28010.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-02-02,Model_C_MaxGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,3,25120.0,75360.0,0.0,월 적립식 정기매수
+2026-02-02,Model_C_MaxGrowth,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,3,28010.0,84030.0,0.0,월 적립식 정기매수
+2026-02-02,Model_C_MaxGrowth,irp,MONTHLY_BUY,0025N0,TIGER TDF2045 적격,6,11495.0,68970.0,0.0,월 적립식 정기매수
+2026-02-02,Model_C_MaxGrowth,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,25120.0,25120.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-03-03,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,10,25075.0,250750.0,0.0,월 적립식 정기매수
+2026-03-03,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,9,27625.0,248625.0,0.0,월 적립식 정기매수
+2026-03-03,Model_C_MaxGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,3,25075.0,75225.0,0.0,월 적립식 정기매수
+2026-03-03,Model_C_MaxGrowth,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,3,27625.0,82875.0,0.0,월 적립식 정기매수
+2026-03-03,Model_C_MaxGrowth,irp,MONTHLY_BUY,0025N0,TIGER TDF2045 적격,6,11480.0,68880.0,0.0,월 적립식 정기매수
+2026-03-03,Model_C_MaxGrowth,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,25075.0,25075.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-04-01,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,10,24760.0,247600.0,0.0,월 적립식 정기매수
+2026-04-01,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,9,27400.0,246600.0,0.0,월 적립식 정기매수
+2026-04-01,Model_C_MaxGrowth,pension_savings,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,24760.0,24760.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-04-01,Model_C_MaxGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,4,24760.0,99040.0,0.0,월 적립식 정기매수
+2026-04-01,Model_C_MaxGrowth,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,2,27400.0,54800.0,0.0,월 적립식 정기매수
+2026-04-01,Model_C_MaxGrowth,irp,MONTHLY_BUY,0025N0,TIGER TDF2045 적격,7,11440.0,80080.0,0.0,월 적립식 정기매수
+2026-04-01,Model_C_MaxGrowth,irp,CASH_SWEEP_BUY,0025N0,TIGER TDF2045 적격,1,11440.0,11440.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-04-29,Model_C_MaxGrowth,pension_savings,DIVIDEND,360200,ACE 미국S&P500,40,62.0,2108.0,372.0,"분배금 수령(세전 2,480원, 외납세 372원)"
+2026-04-29,Model_C_MaxGrowth,pension_savings,DIVIDEND,367380,ACE 미국나스닥100,36,40.0,1224.0,216.0,"분배금 수령(세전 1,440원, 외납세 216원)"
+2026-04-29,Model_C_MaxGrowth,irp,DIVIDEND,360200,ACE 미국S&P500,16,62.0,843.0,149.0,"분배금 수령(세전 992원, 외납세 149원)"
+2026-04-29,Model_C_MaxGrowth,irp,DIVIDEND,367380,ACE 미국나스닥100,10,40.0,340.0,60.0,"분배금 수령(세전 400원, 외납세 60원)"
+2026-05-04,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,10,26550.0,265500.0,0.0,월 적립식 정기매수
+2026-05-04,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,7,30960.0,216720.0,0.0,월 적립식 정기매수
+2026-05-04,Model_C_MaxGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,3,26550.0,79650.0,0.0,월 적립식 정기매수
+2026-05-04,Model_C_MaxGrowth,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,2,30960.0,61920.0,0.0,월 적립식 정기매수
+2026-05-04,Model_C_MaxGrowth,irp,MONTHLY_BUY,0025N0,TIGER TDF2045 적격,6,11995.0,71970.0,0.0,월 적립식 정기매수
+2026-05-04,Model_C_MaxGrowth,irp,CASH_SWEEP_BUY,367380,ACE 미국나스닥100,1,30960.0,30960.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-05-04,Model_C_MaxGrowth,irp,CASH_SWEEP_BUY,0025N0,TIGER TDF2045 적격,1,11995.0,11995.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-06-01,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,10,28670.0,286700.0,0.0,월 적립식 정기매수
+2026-06-01,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,6,34950.0,209700.0,0.0,월 적립식 정기매수
+2026-06-01,Model_C_MaxGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,4,28670.0,114680.0,0.0,월 적립식 정기매수
+2026-06-01,Model_C_MaxGrowth,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,1,34950.0,34950.0,0.0,월 적립식 정기매수
+2026-06-01,Model_C_MaxGrowth,irp,MONTHLY_BUY,0025N0,TIGER TDF2045 적격,5,12740.0,63700.0,0.0,월 적립식 정기매수
+2026-06-01,Model_C_MaxGrowth,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,28670.0,28670.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-06-01,Model_C_MaxGrowth,irp,CASH_SWEEP_BUY,0025N0,TIGER TDF2045 적격,1,12740.0,12740.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-07-01,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,9,29150.0,262350.0,0.0,월 적립식 정기매수
+2026-07-01,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,7,35700.0,249900.0,0.0,월 적립식 정기매수
+2026-07-01,Model_C_MaxGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,3,29150.0,87450.0,0.0,월 적립식 정기매수
+2026-07-01,Model_C_MaxGrowth,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,2,35700.0,71400.0,0.0,월 적립식 정기매수
+2026-07-01,Model_C_MaxGrowth,irp,MONTHLY_BUY,0025N0,TIGER TDF2045 적격,5,13000.0,65000.0,0.0,월 적립식 정기매수
+2026-07-01,Model_C_MaxGrowth,irp,CASH_SWEEP_BUY,0025N0,TIGER TDF2045 적격,1,13000.0,13000.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-07-30,Model_C_MaxGrowth,pension_savings,DIVIDEND,360200,ACE 미국S&P500,69,66.0,3871.0,683.0,"분배금 수령(세전 4,554원, 외납세 683원)"
+2026-07-30,Model_C_MaxGrowth,pension_savings,DIVIDEND,367380,ACE 미국나스닥100,56,45.0,2142.0,378.0,"분배금 수령(세전 2,520원, 외납세 378원)"
+2026-07-30,Model_C_MaxGrowth,irp,DIVIDEND,360200,ACE 미국S&P500,27,66.0,1515.0,267.0,"분배금 수령(세전 1,782원, 외납세 267원)"
+2026-07-30,Model_C_MaxGrowth,irp,DIVIDEND,367380,ACE 미국나스닥100,16,45.0,612.0,108.0,"분배금 수령(세전 720원, 외납세 108원)"
+2026-08-03,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,7,26980.0,188860.0,0.0,월 적립식 정기매수
+2026-08-03,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,10,30985.0,309850.0,0.0,월 적립식 정기매수
+2026-08-03,Model_C_MaxGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,3,26980.0,80940.0,0.0,월 적립식 정기매수
+2026-08-03,Model_C_MaxGrowth,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,3,30985.0,92955.0,0.0,월 적립식 정기매수
+2026-08-03,Model_C_MaxGrowth,irp,MONTHLY_BUY,0025N0,TIGER TDF2045 적격,4,12160.0,48640.0,0.0,월 적립식 정기매수
+2026-08-03,Model_C_MaxGrowth,irp,CASH_SWEEP_BUY,367380,ACE 미국나스닥100,1,30985.0,30985.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-08-03,Model_C_MaxGrowth,irp,CASH_SWEEP_BUY,0025N0,TIGER TDF2045 적격,1,12160.0,12160.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-09-01,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,10,26445.0,264450.0,0.0,월 적립식 정기매수
+2026-09-01,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,8,30730.0,245840.0,0.0,월 적립식 정기매수
+2026-09-01,Model_C_MaxGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,4,26445.0,105780.0,0.0,월 적립식 정기매수
+2026-09-01,Model_C_MaxGrowth,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,2,30730.0,61460.0,0.0,월 적립식 정기매수
+2026-09-01,Model_C_MaxGrowth,irp,MONTHLY_BUY,0025N0,TIGER TDF2045 적격,6,11925.0,71550.0,0.0,월 적립식 정기매수
+2026-09-01,Model_C_MaxGrowth,irp,CASH_SWEEP_BUY,0025N0,TIGER TDF2045 적격,1,11925.0,11925.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-10-01,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,11,26255.0,288805.0,0.0,월 적립식 정기매수
+2026-10-01,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,6,31910.0,191460.0,0.0,월 적립식 정기매수
+2026-10-01,Model_C_MaxGrowth,pension_savings,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,26255.0,26255.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-10-01,Model_C_MaxGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,4,26255.0,105020.0,0.0,월 적립식 정기매수
+2026-10-01,Model_C_MaxGrowth,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,1,31910.0,31910.0,0.0,월 적립식 정기매수
+2026-10-01,Model_C_MaxGrowth,irp,MONTHLY_BUY,0025N0,TIGER TDF2045 적격,6,11870.0,71220.0,0.0,월 적립식 정기매수
+2026-10-01,Model_C_MaxGrowth,irp,CASH_SWEEP_BUY,367380,ACE 미국나스닥100,1,31910.0,31910.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-10-01,Model_C_MaxGrowth,irp,CASH_SWEEP_BUY,0025N0,TIGER TDF2045 적격,1,11870.0,11870.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-10-29,Model_C_MaxGrowth,pension_savings,DIVIDEND,360200,ACE 미국S&P500,98,59.0,4915.0,867.0,"분배금 수령(세전 5,782원, 외납세 867원)"
+2026-10-29,Model_C_MaxGrowth,pension_savings,DIVIDEND,367380,ACE 미국나스닥100,80,37.0,2516.0,444.0,"분배금 수령(세전 2,960원, 외납세 444원)"
+2026-10-29,Model_C_MaxGrowth,irp,DIVIDEND,360200,ACE 미국S&P500,38,59.0,1906.0,336.0,"분배금 수령(세전 2,242원, 외납세 336원)"
+2026-10-29,Model_C_MaxGrowth,irp,DIVIDEND,367380,ACE 미국나스닥100,24,37.0,755.0,133.0,"분배금 수령(세전 888원, 외납세 133원)"
+2026-11-02,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,6,25640.0,153840.0,0.0,월 적립식 정기매수
+2026-11-02,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,11,29265.0,321915.0,0.0,월 적립식 정기매수
+2026-11-02,Model_C_MaxGrowth,pension_savings,CASH_SWEEP_BUY,367380,ACE 미국나스닥100,1,29265.0,29265.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-11-02,Model_C_MaxGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,3,25640.0,76920.0,0.0,월 적립식 정기매수
+2026-11-02,Model_C_MaxGrowth,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,3,29265.0,87795.0,0.0,월 적립식 정기매수
+2026-11-02,Model_C_MaxGrowth,irp,MONTHLY_BUY,0025N0,TIGER TDF2045 적격,4,11630.0,46520.0,0.0,월 적립식 정기매수
+2026-11-02,Model_C_MaxGrowth,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,25640.0,25640.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-11-02,Model_C_MaxGrowth,irp,CASH_SWEEP_BUY,0025N0,TIGER TDF2045 적격,1,11630.0,11630.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-12-01,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,9,24410.0,219690.0,0.0,월 적립식 정기매수
+2026-12-01,Model_C_MaxGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,9,27250.0,245250.0,0.0,월 적립식 정기매수
+2026-12-01,Model_C_MaxGrowth,pension_savings,CASH_SWEEP_BUY,367380,ACE 미국나스닥100,1,27250.0,27250.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-12-01,Model_C_MaxGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,3,24410.0,73230.0,0.0,월 적립식 정기매수
+2026-12-01,Model_C_MaxGrowth,irp,MONTHLY_BUY,367380,ACE 미국나스닥100,3,27250.0,81750.0,0.0,월 적립식 정기매수
+2026-12-01,Model_C_MaxGrowth,irp,MONTHLY_BUY,0025N0,TIGER TDF2045 적격,5,11185.0,55925.0,0.0,월 적립식 정기매수
+2026-12-01,Model_C_MaxGrowth,irp,CASH_SWEEP_BUY,367380,ACE 미국나스닥100,1,27250.0,27250.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-12-01,Model_C_MaxGrowth,irp,CASH_SWEEP_BUY,0025N0,TIGER TDF2045 적격,1,11185.0,11185.0,0.0,잔여현금 최우선 저평가 종목 추가매수
+2026-12-29,Model_C_MaxGrowth,irp,DIVIDEND,0025N0,TIGER TDF2045 적격,76,165.0,10659.0,1881.0,"분배금 수령(세전 12,540원, 외납세 1,881원)"

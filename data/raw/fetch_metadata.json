@@ -1,0 +1,29 @@
+{
+  "fetched_at": "2026-12-31T04:30:48.486545",
+  "universe_count": 47,
+  "live_matched_count": 47,
+  "domestic_price_cols": 47,
+  "domestic_date_range": [
+    "2020-01-02",
+    "2026-12-30"
+  ],
+  "proxy_cols": [
+    "069500.KS",
+    "148070.KS",
+    "161510.KS",
+    "IEF",
+    "KRW=X",
+    "QQQ",
+    "QYLD",
+    "SCHD",
+    "SHY",
+    "SPY",
+    "TLT",
+    "URTH",
+    "XYLD"
+  ],
+  "proxy_date_range": [
+    "2015-01-02",
+    "2026-12-30"
+  ]
+}

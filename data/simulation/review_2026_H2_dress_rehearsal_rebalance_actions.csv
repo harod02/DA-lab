@@ -1,0 +1,20 @@
+﻿model_id,account,ticker,name,target_weight_pct,actual_weight_pct,drift_pctp,delta_krw,suggested_qty,action
+Model_A_CoreGrowth,IRP,360200,ACE 미국S&P500,50.0,51.22,1.22,-34306.0,-1,HOLD
+Model_A_CoreGrowth,IRP,148020,RISE 200,20.0,17.29,-2.71,75949.0,1,NEXT_DCA_PRIORITY
+Model_A_CoreGrowth,IRP,438080,ACE 미국S&P500미국채혼합50액티브,30.0,29.97,-0.03,974.0,0,NEXT_DCA_PRIORITY
+Model_A_CoreGrowth,연금저축,360200,ACE 미국S&P500,55.0,54.59,-0.41,24099.0,1,NEXT_DCA_PRIORITY
+Model_A_CoreGrowth,연금저축,367380,ACE 미국나스닥100,25.0,25.31,0.31,-18090.0,-1,HOLD
+Model_A_CoreGrowth,연금저축,458730,TIGER 미국배당다우존스,20.0,19.67,-0.33,18942.0,1,NEXT_DCA_PRIORITY
+Model_B_BalancedSharpe,IRP,367380,ACE 미국나스닥100,40.0,40.07,0.07,-2159.0,0,HOLD
+Model_B_BalancedSharpe,IRP,360200,ACE 미국S&P500,30.0,29.12,-0.88,25608.0,1,NEXT_DCA_PRIORITY
+Model_B_BalancedSharpe,IRP,438100,ACE 미국나스닥100미국채혼합50액티브,15.0,15.08,0.08,-2331.0,0,HOLD
+Model_B_BalancedSharpe,IRP,471230,KODEX 국고채10년액티브,15.0,14.78,-0.22,6429.0,0,NEXT_DCA_PRIORITY
+Model_B_BalancedSharpe,연금저축,360200,ACE 미국S&P500,45.0,45.83,0.83,-48138.0,-2,HOLD
+Model_B_BalancedSharpe,연금저축,458730,TIGER 미국배당다우존스,25.0,24.89,-0.11,6137.0,0,NEXT_DCA_PRIORITY
+Model_B_BalancedSharpe,연금저축,148020,RISE 200,15.0,13.98,-1.02,59052.0,1,NEXT_DCA_PRIORITY
+Model_B_BalancedSharpe,연금저축,161510,PLUS 고배당주,15.0,15.07,0.07,-4248.0,0,HOLD
+Model_C_MaxGrowth,IRP,360200,ACE 미국S&P500,40.0,39.08,-0.92,26243.0,1,NEXT_DCA_PRIORITY
+Model_C_MaxGrowth,IRP,367380,ACE 미국나스닥100,30.0,30.73,0.73,-20814.0,-1,HOLD
+Model_C_MaxGrowth,IRP,0025N0,TIGER TDF2045 적격,30.0,29.64,-0.36,10296.0,1,NEXT_DCA_PRIORITY
+Model_C_MaxGrowth,연금저축,360200,ACE 미국S&P500,50.0,49.11,-0.89,50714.0,2,NEXT_DCA_PRIORITY
+Model_C_MaxGrowth,연금저축,367380,ACE 미국나스닥100,50.0,50.6,0.6,-34162.0,-1,HOLD

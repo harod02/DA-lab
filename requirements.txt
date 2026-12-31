@@ -1,0 +1,11 @@
+pandas>=2.2.0
+numpy>=1.26.0
+scipy>=1.13.0
+matplotlib>=3.9.0
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.2.0
+yfinance>=0.2.50
+finance-datareader>=0.9.90
+pykrx>=1.0.45
+tabulate>=0.9.0
