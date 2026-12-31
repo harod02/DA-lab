@@ -1,7 +1,7 @@
 ﻿model_id,account,ticker,name,target_weight_pct,actual_weight_pct,drift_pctp,delta_krw,suggested_qty,action
-Model_A_CoreGrowth,IRP,360200,ACE 미국S&P500,50.0,51.22,1.22,-34306.0,-1,HOLD
-Model_A_CoreGrowth,IRP,148020,RISE 200,20.0,17.29,-2.71,75949.0,1,NEXT_DCA_PRIORITY
-Model_A_CoreGrowth,IRP,438080,ACE 미국S&P500미국채혼합50액티브,30.0,29.97,-0.03,974.0,0,NEXT_DCA_PRIORITY
+Model_A_CoreGrowth,IRP,360200,ACE 미국S&P500,50.0,51.22,1.22,-34272.0,-1,HOLD
+Model_A_CoreGrowth,IRP,148020,RISE 200,20.0,17.29,-2.71,75963.0,1,NEXT_DCA_PRIORITY
+Model_A_CoreGrowth,IRP,438080,ACE 미국S&P500미국채혼합50액티브,30.0,29.96,-0.04,995.0,0,NEXT_DCA_PRIORITY
 Model_A_CoreGrowth,연금저축,360200,ACE 미국S&P500,55.0,54.59,-0.41,24099.0,1,NEXT_DCA_PRIORITY
 Model_A_CoreGrowth,연금저축,367380,ACE 미국나스닥100,25.0,25.31,0.31,-18090.0,-1,HOLD
 Model_A_CoreGrowth,연금저축,458730,TIGER 미국배당다우존스,20.0,19.67,-0.33,18942.0,1,NEXT_DCA_PRIORITY

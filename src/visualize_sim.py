@@ -63,7 +63,7 @@ def generate_simulation_charts(is_live: bool = False) -> None:
         lbl = f"{labels[mid]} → {row['final_value_krw']/1e4:,.0f}만 (XIRR {row['xirr_pct']:+.1f}%)"
         ax1.plot(sub.index, sub["total_value_krw"] / 1e4, color=color, lw=2.2, label=lbl)
 
-    title_prefix = "2027+ 실전 가상투자" if is_live else "2026 연간 드레스 리허설 (정수 주·실제 분배금·반기 리밸런싱)"
+    title_prefix = "2027+ 실전 가상투자" if is_live else "2026 연간 드레스 리허설 (정수 주·실제 분배금·분기 리밸런싱)"
     ax1.set_title(f"① {title_prefix}: 모델별 평가자산 추이", fontsize=11.5, fontweight="bold", pad=10)
     ax1.set_ylabel("평가자산 (만 원)", fontsize=10, fontweight="bold")
     ax1.yaxis.set_major_formatter(mticker.FuncFormatter(lambda y, _: f"{y:,.0f}만"))

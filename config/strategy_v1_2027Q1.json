@@ -1,14 +1,18 @@
 {
-  "strategy_version": "v1.0-2027H1",
+  "strategy_version": "v1.1-2027Q1",
   "effective_date": "2027-01-01",
   "base_analysis_date": "2026-12-31",
+  "analysis_cycle": "monthly",
+  "review_cycle": "quarterly",
+  "review_schedule_months": [3, 6, 9, 12],
   "monthly_budget_krw": {
     "pension_savings": 500000,
     "irp": 250000,
     "total": 750000
   },
   "rules": {
-    "rebalance_months": [6, 12],
+    "analysis_frequency": "monthly",
+    "rebalance_months": [3, 6, 9, 12],
     "drift_band_pct": 5.0,
     "irp_max_risky_pct": 70.0,
     "us_dividend_wht_rate": 0.15,
@@ -16,7 +20,8 @@
     "min_aum_100m_krw": 1000,
     "min_daily_val_m_krw": 500,
     "max_expense_creep_pctp": 0.05,
-    "max_disparity_abs_pct": 1.0
+    "max_disparity_abs_pct": 1.0,
+    "consecutive_watch_quarters_for_revision": 2
   },
   "baseline_expectations_2026": {
     "description": "2026-12-31 기준 12년 프록시 및 3.5년 국내 실데이터 백테스트에서 도출된 기대 성과·리스크 기준선",
@@ -95,6 +100,11 @@
       "version": "v1.0-2027H1",
       "date": "2026-12-31",
       "summary": "최초 전략 수립 — 47개 ETF 스크리닝 및 12년/3.5년 이중 백테스트 기반 3대 모델 확정"
+    },
+    {
+      "version": "v1.1-2027Q1",
+      "date": "2026-12-31",
+      "summary": "매월 전략 분석(monthly_analysis) + 분기말(3·6·9·12월) 자동 재분석·리밸런싱·전략 개정(2분기 연속 이탈 시 v2 개정) 이원화 체계 도입"
     }
   ]
 }

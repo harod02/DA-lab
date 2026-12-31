@@ -33,9 +33,9 @@
 3. [**03. 이중 백테스트 정량 분석 리포트**](docs/03_backtest_analysis.md)  
    12년 장기 프록시 스트레스 테스트(2015~2026) + 실제 국내 상장 ETF 검증(2023.07~2026.12) + IRP 30% 대결 + 환율/커버드콜/세후 시뮬레이션
 4. [**04. 전략별 모델 포트폴리오 및 운용 실행 가이드**](docs/04_model_portfolios.md)  
-   연금저축(월 50만)·IRP(월 25만) 분리 배분표, 3~6종목 매수 수칙, 반기 리밸런싱·연간 점검 체크리스트
-5. [**05. 2027년 가상 투자 시뮬레이션 및 반기별 전략 재반영 가이드**](docs/05_paper_trading_2027.md)  
-   2027년 1월 계좌별 정수 주 매수 주문서, 2026년 실시장 드레스 리허설([리뷰 샘플](docs/reviews/2026_H2_dress_rehearsal_review.md)), 반기별 가설 사후 검증·전략 개정(`v1→v2`) 거버넌스 루프
+   연금저축(월 50만)·IRP(월 25만) 분리 배분표, 3~6종목 매수 수칙, 월간 분석·분기 리밸런싱 체크리스트
+5. [**05. 2027년 가상 투자 시뮬레이션 및 월간 분석·분기 재반영 가이드**](docs/05_paper_trading_2027.md)  
+   2027년 1월 계좌별 정수 주 매수 주문서, [월간 분석 샘플](docs/monthly/2026_12_dress_rehearsal_monthly_analysis.md), [분기 리뷰 샘플](docs/reviews/2026_Q4_dress_rehearsal_review.md), 매월 전략 분석·분기말(3·6·9·12월) 리밸런싱 및 전략 개정(`v1→v2`) 거버넌스 루프
 
 ---
 
@@ -46,28 +46,30 @@ DA-lab/
 ├── README.md
 ├── requirements.txt
 ├── config/
-│   └── strategy_v1_2027H1.json  # 버전 관리형 모델 포트폴리오·리스크·반기 평가 규칙
+│   └── strategy_v1_2027Q1.json  # 버전 관리형 모델 포트폴리오·월간 분석·분기 평가 규칙
 ├── docs/
 │   ├── 01_research_framework.md
 │   ├── 02_etf_screening_report.md
 │   ├── 03_backtest_analysis.md
 │   ├── 04_model_portfolios.md
 │   ├── 05_paper_trading_2027.md
-│   └── reviews/                 # 반기별 자동 생성 사후 평가·전략 피드백 리포트
+│   ├── monthly/                 # 매월 자동/정기 생성 월간 전략 분석 리포트
+│   └── reviews/                 # 분기말 자동 생성 사후 평가·전략 피드백 리포트
 ├── src/
 │   ├── universe.py              # 47개 후보 ETF 메타데이터 (KOFIA 실부담비용·IRP 적격 여부)
 │   ├── fetch_data.py            # Naver Finance 실시간 스냅샷 + yfinance/FDR 수정주가·12년 프록시 수집
 │   ├── screen_etfs.py           # 4대 축 정량 스코어카드 산출
 │   ├── backtest.py              # 이중 백테스트 엔진 (12년 프록시 + 국내 실데이터 + 세후 시뮬레이션)
-│   ├── paper_portfolio.py       # 2027년 1월+ 계좌별 정수 주 가상 투자 시뮬레이터 (분배금·IRP 70% 반영)
-│   ├── semiannual_review.py     # 반기별 가설 사후 검증·종목 건전성 감사·전략 재반영 제안 엔진
+│   ├── paper_portfolio.py       # 2027년 1월+ 계좌별 정수 주 가상 투자 시뮬레이터 (분배금·IRP 70%·분기 리밸런싱)
+│   ├── monthly_analysis.py      # 매월 전략 분석·조기경보·익월 적립 우선배분 리포트 생성기
+│   ├── quarterly_review.py      # 분기말 가설 사후 검증·종목 건전성 감사·전략 재반영 제안 엔진
 │   ├── visualize.py             # 리서치 시각화 차트 5종 생성
 │   ├── visualize_sim.py         # 가상 투자 성과·시간가중수익률 차트 생성
 │   └── run_all.py               # 전체 파이프라인 원클릭 재현 실행기
 └── data/
     ├── raw/                     # 수집 시세 및 실시간 스냅샷 CSV
     ├── processed/               # ETF 스코어카드 및 백테스트 결과 CSV
-    ├── simulation/              # 가상 투자 원장, 2027-01 주문서, 반기 리뷰 JSON/CSV
+    ├── simulation/              # 가상 투자 원장, 2027-01 주문서, 월간/분기 리뷰 JSON/CSV
     └── charts/                  # 리포트용 시각화 차트 PNG 6종
 ```
 
@@ -83,9 +85,10 @@ python3 -m venv .venv
 # 2. 전체 리서치 파이프라인 재실행 (시세 수집 -> 스크리닝 -> 이중 백테스트 -> 차트)
 .venv/bin/python -m src.run_all
 
-# 3. 2027년 1월+ 실전 가상 투자 트래커 업데이트 (월별 체결·분배금·평가손익 반영)
+# 3. 2027년 1월+ 실전 가상 투자 트래커 업데이트 및 매월 전략 분석 (예: 2027-01)
 .venv/bin/python -m src.paper_portfolio --mode live
+.venv/bin/python -m src.monthly_analysis --live --month 2027_01 --m-start 2027-01-01 --m-end 2027-01-31 --cum-start 2027-01-01
 
-# 4. 반기별 재분석 및 전략 재반영 리포트 생성 (예: 2027-H1)
-.venv/bin/python -m src.semiannual_review --live --period 2027_H1 --start 2027-01-01 --end 2027-06-30
+# 4. 분기말 재분석 및 전략 재반영 리포트 생성 (매년 3·6·9·12월 말 자동 스케줄 연동)
+.venv/bin/python -m src.quarterly_review --live --period 2027_Q1 --q-start 2027-01-01 --q-end 2027-03-31 --cum-start 2027-01-01
 ```

@@ -1,4 +1,4 @@
 ﻿model_id,model_name,start_date,end_date,months_invested,total_deposited_krw,final_value_krw,profit_krw,simple_return_pct,xirr_pct,twr_total_return_pct,twr_cagr_pct,twr_vol_pct,twr_mdd_pct,twr_sharpe,cum_net_div_krw,ending_cash_krw,max_irp_risky_pct,ending_irp_risky_pct,rebalance_trades
-Model_A_CoreGrowth,"모델 A. 핵심 성장·채권혼합 균형형 (P2, 기본 추천)",2026-01-02,2026-12-30,12,9000000.0,8618408.0,-381592.0,-4.24,-7.82,2.59,2.62,13.74,-20.16,-0.028,58138.0,67568.0,70.59,68.52,0
+Model_A_CoreGrowth,"모델 A. 핵심 성장·채권혼합 균형형 (P2, 기본 추천)",2026-01-02,2026-12-30,12,9000000.0,8618478.0,-381522.0,-4.24,-7.81,2.6,2.62,13.74,-20.16,-0.028,58138.0,67638.0,70.59,68.51,1
 Model_B_BalancedSharpe,"모델 B. 글로벌·국내 배당성장 분산형 (P6, 샤프 1위)",2026-01-02,2026-12-30,12,9000000.0,8680676.0,-319324.0,-3.55,-6.55,8.79,8.87,14.78,-18.91,0.398,90286.0,40351.0,71.3,69.19,0
 Model_C_MaxGrowth,"모델 C. 초장기 성장 극대화형 (P1, 최대 수익 추구)",2026-01-02,2026-12-30,12,9000000.0,8556757.0,-443243.0,-4.92,-9.06,-0.45,-0.45,15.87,-22.55,-0.217,34557.0,32277.0,69.97,69.81,0

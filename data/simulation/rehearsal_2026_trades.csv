@@ -29,13 +29,14 @@
 2026-03-03,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,438080,ACE 미국S&P500미국채혼합50액티브,1,13905.0,13905.0,0.0,잔여현금 최우선 저평가 종목 추가매수
 2026-03-03,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,25075.0,25075.0,0.0,잔여현금 최우선 저평가 종목 추가매수
 2026-03-30,Model_A_CoreGrowth,pension_savings,DIVIDEND,458730,TIGER 미국배당다우존스,20,36.0,612.0,108.0,"분배금 수령(세전 720원, 외납세 108원)"
+2026-03-31,Model_A_CoreGrowth,irp,REBALANCE_SELL,438080,ACE 미국S&P500미국채혼합50액티브,-1,14110.0,-14110.0,0.0,분기 리밸런싱 매도 (최대괴리 9.9%p)
 2026-04-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,360200,ACE 미국S&P500,11,24760.0,272360.0,0.0,월 적립식 정기매수
 2026-04-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,367380,ACE 미국나스닥100,4,27400.0,109600.0,0.0,월 적립식 정기매수
 2026-04-01,Model_A_CoreGrowth,pension_savings,MONTHLY_BUY,458730,TIGER 미국배당다우존스,7,14735.0,103145.0,0.0,월 적립식 정기매수
 2026-04-01,Model_A_CoreGrowth,pension_savings,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,24760.0,24760.0,0.0,잔여현금 최우선 저평가 종목 추가매수
 2026-04-01,Model_A_CoreGrowth,irp,MONTHLY_BUY,360200,ACE 미국S&P500,4,24760.0,99040.0,0.0,월 적립식 정기매수
 2026-04-01,Model_A_CoreGrowth,irp,MONTHLY_BUY,148020,RISE 200,1,82910.0,82910.0,0.0,월 적립식 정기매수
-2026-04-01,Model_A_CoreGrowth,irp,MONTHLY_BUY,438080,ACE 미국S&P500미국채혼합50액티브,4,14040.0,56160.0,0.0,월 적립식 정기매수
+2026-04-01,Model_A_CoreGrowth,irp,MONTHLY_BUY,438080,ACE 미국S&P500미국채혼합50액티브,5,14040.0,70200.0,0.0,월 적립식 정기매수
 2026-04-01,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,360200,ACE 미국S&P500,1,24760.0,24760.0,0.0,잔여현금 최우선 저평가 종목 추가매수
 2026-04-01,Model_A_CoreGrowth,irp,CASH_SWEEP_BUY,438080,ACE 미국S&P500미국채혼합50액티브,1,14040.0,14040.0,0.0,잔여현금 최우선 저평가 종목 추가매수
 2026-04-29,Model_A_CoreGrowth,pension_savings,DIVIDEND,360200,ACE 미국S&P500,45,62.0,2372.0,418.0,"분배금 수령(세전 2,790원, 외납세 418원)"

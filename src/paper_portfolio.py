@@ -6,7 +6,7 @@ Simulates realistic Korean personal pension investing:
   - Real dividend/distribution cash collection (15% US WHT on overseas ETFs, 0% on domestic ETFs)
     automatically pooled into account cash for reinvestment on the next monthly buy
   - IRP 70% risky-asset cap monitoring & enforcement (excess cash routed to safe assets when >70%)
-  - Semi-annual rebalancing (June / December) with ±5%p drift band rule
+  - Quarterly rebalancing (March / June / September / December) with ±5%p drift band rule
   - Generates:
       * 2027-01 Opening Buy Schedule (estimated share counts & leftover cash based on latest close)
       * Live forward tracking ledger (automatically executes every trading month from 2027-01 onward)
@@ -29,7 +29,7 @@ import yfinance as yf
 from src.backtest import calc_xirr
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
-CONFIG_PATH = ROOT_DIR / "config" / "strategy_v1_2027H1.json"
+CONFIG_PATH = ROOT_DIR / "config" / "strategy_v1_2027Q1.json"
 RAW_DIR = ROOT_DIR / "data" / "raw"
 SIM_DIR = ROOT_DIR / "data" / "simulation"
 
@@ -304,7 +304,7 @@ def run_model_paper_simulation(
 
             cashflows.append((dt, -total_dep_today))
 
-        # 3. Semi-annual Rebalancing (±5%p Drift Band Check on June & Dec last trading day)
+        # 3. Quarterly Rebalancing (±5%p Drift Band Check on Mar/Jun/Sep/Dec last trading day)
         if dt in rebal_days:
             for acc_name, acc in accounts.items():
                 tot_val = acc.total_value(px_row)
@@ -338,7 +338,7 @@ def run_model_paper_simulation(
                                         "price_krw": round(p, 0),
                                         "amount_krw": round(-proceeds, 0),
                                         "wht_krw": 0.0,
-                                        "note": f"반기 리밸런싱 매도 (최대괴리 {max_drift*100:.1f}%p)",
+                                        "note": f"분기 리밸런싱 매도 (최대괴리 {max_drift*100:.1f}%p)",
                                     }
                                 )
                     # Buy underweight positions
@@ -365,7 +365,7 @@ def run_model_paper_simulation(
                                         "price_krw": round(p, 0),
                                         "amount_krw": round(cost, 0),
                                         "wht_krw": 0.0,
-                                        "note": f"반기 리밸런싱 매수 (최대괴리 {max_drift*100:.1f}%p)",
+                                        "note": f"분기 리밸런싱 매수 (최대괴리 {max_drift*100:.1f}%p)",
                                     }
                                 )
 

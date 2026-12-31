@@ -5,8 +5,8 @@
 2026-12-30,Model_A_CoreGrowth,pension_savings,CASH,계좌 예수금(잔여현금),False,0,1.0,24951.0,0.0,0.43,0.43
 2026-12-30,Model_A_CoreGrowth,irp,360200,ACE 미국S&P500,True,58,24785.0,1437530.0,50.0,51.22,1.22
 2026-12-30,Model_A_CoreGrowth,irp,148020,RISE 200,True,6,80890.0,485340.0,20.0,17.29,-2.71
-2026-12-30,Model_A_CoreGrowth,irp,438080,ACE 미국S&P500미국채혼합50액티브,False,64,13140.0,840960.0,30.0,29.97,-0.03
-2026-12-30,Model_A_CoreGrowth,irp,CASH,계좌 예수금(잔여현금),False,0,1.0,42617.0,0.0,1.52,1.52
+2026-12-30,Model_A_CoreGrowth,irp,438080,ACE 미국S&P500미국채혼합50액티브,False,64,13140.0,840960.0,30.0,29.96,-0.04
+2026-12-30,Model_A_CoreGrowth,irp,CASH,계좌 예수금(잔여현금),False,0,1.0,42687.0,0.0,1.52,1.52
 2026-12-30,Model_B_BalancedSharpe,pension_savings,360200,ACE 미국S&P500,True,107,24785.0,2651995.0,45.0,45.83,0.83
 2026-12-30,Model_B_BalancedSharpe,pension_savings,458730,TIGER 미국배당다우존스,True,97,14850.0,1440450.0,25.0,24.89,-0.11
 2026-12-30,Model_B_BalancedSharpe,pension_savings,148020,RISE 200,True,10,80890.0,808900.0,15.0,13.98,-1.02
