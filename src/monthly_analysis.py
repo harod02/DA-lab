@@ -25,6 +25,7 @@ from src.quarterly_review import (
     evaluate_hypotheses,
     _quarter_twr_return,
 )
+from src.sector_watchlist import evaluate_sector_watchlist, render_watchlist_markdown
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT_DIR / "data" / "raw"
@@ -78,6 +79,17 @@ def generate_monthly_analysis(
         )
 
     warnings = health_df[health_df["flags"] != "정상"][["ticker", "name", "flags", "verdict"]].to_dict(orient="records")
+
+    watchlist_result: dict = {"enabled": False}
+    try:
+        watchlist_result = evaluate_sector_watchlist(
+            strategy,
+            as_of_end=m_end,
+            label=month_label,
+        )
+    except Exception as exc:
+        print(f"  [WARN] Sector watchlist evaluation skipped due to error: {exc}")
+
     payload = {
         "month": month_label,
         "analysis_cycle": "monthly",
@@ -89,6 +101,15 @@ def generate_monthly_analysis(
         "models": model_rows,
         "monthly_hypothesis_pulse": hyp_results,
         "early_warnings": warnings,
+        "sector_watchlist": {
+            "enabled": watchlist_result.get("enabled", False),
+            "macro_headline": watchlist_result.get("macro", {}).get("regime", {}).get("headline"),
+            "top_picks": [
+                {"ticker": p["ticker"], "name": p["name"], "theme": p["theme"], "total_score": p["total_score"]}
+                for p in watchlist_result.get("top_picks", [])
+            ],
+            "krx_emerging_radar": watchlist_result.get("krx_emerging_radar", []),
+        },
     }
     (SIM_DIR / f"monthly_{month_label}.json").write_text(
         json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8"
@@ -151,9 +172,17 @@ def generate_monthly_analysis(
             f"  - `{p['model_id']}` [{p['account']}] **{p['name']} (`{p['ticker']}`)** — 목표 {p['target_weight_pct']:.1f}% vs 현재 {p['actual_weight_pct']:.2f}% (괴리 `{p['drift_pctp']:+.2f}%p`, 부족분 {p['delta_krw']:+,.0f}원)"
         )
 
+    if watchlist_result.get("enabled"):
+        lines += render_watchlist_markdown(
+            watchlist_result,
+            section_num=4,
+            is_quarterly=False,
+            is_live=not is_dress_rehearsal,
+        )
+
     lines += [
         "",
-        "> *참고: 월간 분석에서는 조기경보 탐지와 익월 적립금 우선 배분(현금흐름 리밸런싱)을 수행하며, ±5%p 초과 매매 리밸런싱 및 전략 버전 개정(`v1→v2`)은 분기말(3·6·9·12월) 공식 평가에서 확정합니다.*",
+        "> *참고: 월간 분석에서는 조기경보 탐지, 익월 적립금 우선 배분(현금흐름 리밸런싱), 유망 섹터 워치리스트(관찰 전용)를 수행하며, ±5%p 초과 매매 리밸런싱 및 전략 버전 개정(`v1→v2`)은 분기말(3·6·9·12월) 공식 평가에서 확정합니다.*",
     ]
 
     out_md = MONTHLY_DIR / f"{month_label}_monthly_analysis.md"

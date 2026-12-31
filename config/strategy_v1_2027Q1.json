@@ -95,6 +95,307 @@
       }
     }
   },
+  "sector_watchlist": {
+    "enabled": true,
+    "mode": "watch_only_option2",
+    "core_allocation_pct": 0.0,
+    "description": "안 2(보수적 관찰 전용): 코어 포트폴리오(모델 A/B/C) 비중은 0% 유지하되, 매월 변화하는 거시·시장 환경(금리·환율·변동성·스타일·지역 주도권)과 KRX 전 종목 레이더를 반영해 유망 섹터 ETF를 동적 분석·순위화합니다.",
+    "governance": {
+      "promotion_rule": "동일 섹터가 2분기(6개월) 연속 워치리스트 Top 3 유지 + S&P500 대비 1년 샤프지수 우위 입증 시, 분기 공식 리뷰에서 위성(Model D, 연금저축 10~15% 이내) 편입 여부를 검토",
+      "max_expense_pct_guideline": 0.75,
+      "overheat_1m_return_pct": 15.0,
+      "overheat_rsi14": 75.0,
+      "radar_min_aum_100m_krw": 1500,
+      "radar_min_trade_val_m_krw": 1000
+    },
+    "candidates": [
+      {
+        "ticker": "487230",
+        "name": "KODEX 미국AI전력핵심인프라",
+        "theme": "AI 전력·인프라(미국)",
+        "region": "US",
+        "fx_hedged": "UH",
+        "benchmark": "360200",
+        "listed_fee_pct": 0.4500,
+        "real_expense_pct": 0.7464,
+        "expense_verified_kofia": true,
+        "regime_profile": {
+          "rates": "neutral_or_falling",
+          "fx": "usd_strong",
+          "risk": "risk_on_or_neutral",
+          "style": "growth_or_balanced",
+          "region_tilt": "us"
+        },
+        "thesis": "AI 데이터센터 전력망·변압기·발전 설비 증설 수혜; 빅테크 외 실물 인프라 분산"
+      },
+      {
+        "ticker": "487240",
+        "name": "KODEX AI전력핵심설비",
+        "theme": "AI 전력·설비(국내)",
+        "region": "KR",
+        "fx_hedged": "KRW",
+        "benchmark": "148020",
+        "listed_fee_pct": 0.3900,
+        "real_expense_pct": 0.4900,
+        "expense_verified_kofia": false,
+        "regime_profile": {
+          "rates": "neutral_or_falling",
+          "fx": "usd_strong",
+          "risk": "risk_on_or_neutral",
+          "style": "balanced",
+          "region_tilt": "kr"
+        },
+        "thesis": "국내 초고압 변압기·전선 수출 슈퍼사이클; 북미 전력망 교체 직접 수혜"
+      },
+      {
+        "ticker": "481180",
+        "name": "SOL 미국AI소프트웨어",
+        "theme": "AI 소프트웨어(미국)",
+        "region": "US",
+        "fx_hedged": "UH",
+        "benchmark": "360200",
+        "listed_fee_pct": 0.4500,
+        "real_expense_pct": 0.7431,
+        "expense_verified_kofia": true,
+        "regime_profile": {
+          "rates": "falling",
+          "fx": "usd_strong",
+          "risk": "risk_on",
+          "style": "growth",
+          "region_tilt": "us"
+        },
+        "thesis": "AI 하드웨어(Capex) 이후 기업용 AI 에이전트·클라우드 수익화 확산 수혜"
+      },
+      {
+        "ticker": "381180",
+        "name": "TIGER 미국필라델피아반도체나스닥",
+        "theme": "글로벌 반도체(미국)",
+        "region": "US",
+        "fx_hedged": "UH",
+        "benchmark": "360200",
+        "listed_fee_pct": 0.4900,
+        "real_expense_pct": 0.7093,
+        "expense_verified_kofia": true,
+        "regime_profile": {
+          "rates": "neutral_or_falling",
+          "fx": "usd_strong",
+          "risk": "risk_on",
+          "style": "growth",
+          "region_tilt": "us"
+        },
+        "thesis": "글로벌 AI 칩·파운드리·장비 30종목 대표(코어 나스닥100과 중복도 높아 기준선 역할)"
+      },
+      {
+        "ticker": "396500",
+        "name": "TIGER 반도체TOP10",
+        "theme": "국내 반도체",
+        "region": "KR",
+        "fx_hedged": "KRW",
+        "benchmark": "148020",
+        "listed_fee_pct": 0.4500,
+        "real_expense_pct": 0.7590,
+        "expense_verified_kofia": true,
+        "regime_profile": {
+          "rates": "neutral_or_falling",
+          "fx": "usd_strong",
+          "risk": "risk_on",
+          "style": "growth",
+          "region_tilt": "kr"
+        },
+        "thesis": "HBM·고대역폭 메모리 및 국내 반도체 장비 핵심 10종목 집중"
+      },
+      {
+        "ticker": "445290",
+        "name": "KODEX 로봇액티브",
+        "theme": "피지컬 AI·로봇(국내)",
+        "region": "KR",
+        "fx_hedged": "KRW",
+        "benchmark": "148020",
+        "listed_fee_pct": 0.5000,
+        "real_expense_pct": 0.5973,
+        "expense_verified_kofia": true,
+        "regime_profile": {
+          "rates": "falling",
+          "fx": "neutral",
+          "risk": "risk_on_or_neutral",
+          "style": "growth",
+          "region_tilt": "kr"
+        },
+        "thesis": "산업 자동화·협동로봇·휴머노이드 밸류체인 액티브 대응"
+      },
+      {
+        "ticker": "0038A0",
+        "name": "KODEX 미국휴머노이드로봇",
+        "theme": "피지컬 AI·로봇(미국)",
+        "region": "US",
+        "fx_hedged": "UH",
+        "benchmark": "360200",
+        "listed_fee_pct": 0.4500,
+        "real_expense_pct": 0.6757,
+        "expense_verified_kofia": true,
+        "regime_profile": {
+          "rates": "falling",
+          "fx": "usd_strong",
+          "risk": "risk_on",
+          "style": "growth",
+          "region_tilt": "us"
+        },
+        "thesis": "미국 휴머노이드·자율주행·피지컬 AI 핵심 밸류체인"
+      },
+      {
+        "ticker": "449450",
+        "name": "PLUS K방산",
+        "theme": "K-방산",
+        "region": "KR",
+        "fx_hedged": "KRW",
+        "benchmark": "148020",
+        "listed_fee_pct": 0.4500,
+        "real_expense_pct": 0.5200,
+        "expense_verified_kofia": false,
+        "regime_profile": {
+          "rates": "high_or_rising",
+          "fx": "usd_strong",
+          "risk": "risk_off_or_neutral",
+          "style": "value_or_balanced",
+          "region_tilt": "kr"
+        },
+        "thesis": "글로벌 국방비 증액·장기 수주잔고 기반; 금리·빅테크 변동과 상관성 낮은 방어적 성장"
+      },
+      {
+        "ticker": "478150",
+        "name": "TIME 글로벌우주테크&방산액티브",
+        "theme": "글로벌 우주·방산",
+        "region": "GLOBAL",
+        "fx_hedged": "UH",
+        "benchmark": "360200",
+        "listed_fee_pct": 0.8000,
+        "real_expense_pct": 1.1670,
+        "expense_verified_kofia": true,
+        "regime_profile": {
+          "rates": "high_or_rising",
+          "fx": "usd_strong",
+          "risk": "risk_off_or_neutral",
+          "style": "balanced",
+          "region_tilt": "us"
+        },
+        "thesis": "글로벌 우주·위성통신·항공방산 액티브(실부담비용 1.17% 고비용 유의)"
+      },
+      {
+        "ticker": "466920",
+        "name": "SOL 조선TOP3플러스",
+        "theme": "K-조선",
+        "region": "KR",
+        "fx_hedged": "KRW",
+        "benchmark": "148020",
+        "listed_fee_pct": 0.4500,
+        "real_expense_pct": 0.5300,
+        "expense_verified_kofia": false,
+        "regime_profile": {
+          "rates": "high_or_rising",
+          "fx": "usd_strong",
+          "risk": "risk_on_or_neutral",
+          "style": "value_or_balanced",
+          "region_tilt": "kr"
+        },
+        "thesis": "친환경 선박 교체·미 해군 MRO 및 LNG선 장기 수주; 달러강세 수익성 우호"
+      },
+      {
+        "ticker": "434730",
+        "name": "HANARO 원자력iSelect",
+        "theme": "원자력·에너지",
+        "region": "KR",
+        "fx_hedged": "KRW",
+        "benchmark": "148020",
+        "listed_fee_pct": 0.4500,
+        "real_expense_pct": 0.5200,
+        "expense_verified_kofia": false,
+        "regime_profile": {
+          "rates": "neutral_or_falling",
+          "fx": "neutral",
+          "risk": "risk_on_or_neutral",
+          "style": "balanced",
+          "region_tilt": "kr"
+        },
+        "thesis": "AI 데이터센터 무탄소 기저전원·SMR 및 원전 해외 수출 밸류체인"
+      },
+      {
+        "ticker": "203780",
+        "name": "TIGER 미국나스닥바이오",
+        "theme": "미국 바이오·헬스케어",
+        "region": "US",
+        "fx_hedged": "UH",
+        "benchmark": "360200",
+        "listed_fee_pct": 0.3000,
+        "real_expense_pct": 0.3800,
+        "expense_verified_kofia": false,
+        "regime_profile": {
+          "rates": "falling",
+          "fx": "usd_strong",
+          "risk": "risk_off_or_neutral",
+          "style": "value_or_balanced",
+          "region_tilt": "us"
+        },
+        "thesis": "금리 안정·인하기 신약 M&A·임상 재평가 수혜; 빅테크와 저상관·상대적 저비용(0.30%)"
+      },
+      {
+        "ticker": "462900",
+        "name": "KoAct 바이오헬스케어액티브",
+        "theme": "국내 바이오·헬스케어",
+        "region": "KR",
+        "fx_hedged": "KRW",
+        "benchmark": "148020",
+        "listed_fee_pct": 0.5000,
+        "real_expense_pct": 0.6500,
+        "expense_verified_kofia": false,
+        "regime_profile": {
+          "rates": "falling",
+          "fx": "krw_strong",
+          "risk": "risk_off_or_neutral",
+          "style": "growth_or_balanced",
+          "region_tilt": "kr"
+        },
+        "thesis": "국내 ADC·비만치료제·바이오시밀러 기술수출 및 금리 인하 수혜"
+      },
+      {
+        "ticker": "466940",
+        "name": "TIGER 은행고배당플러스TOP10",
+        "theme": "국내 금융·은행",
+        "region": "KR",
+        "fx_hedged": "KRW",
+        "benchmark": "148020",
+        "listed_fee_pct": 0.3000,
+        "real_expense_pct": 0.3820,
+        "expense_verified_kofia": true,
+        "regime_profile": {
+          "rates": "high_or_rising",
+          "fx": "krw_strong",
+          "risk": "risk_off_or_neutral",
+          "style": "value",
+          "region_tilt": "kr"
+        },
+        "thesis": "고금리 유지·주주환원(밸류업)·저PBR 가치주 순환매 국면에서 높은 방어력과 월배당"
+      },
+      {
+        "ticker": "091180",
+        "name": "KODEX 자동차",
+        "theme": "국내 자동차·모빌리티",
+        "region": "KR",
+        "fx_hedged": "KRW",
+        "benchmark": "148020",
+        "listed_fee_pct": 0.4500,
+        "real_expense_pct": 0.5100,
+        "expense_verified_kofia": false,
+        "regime_profile": {
+          "rates": "high_or_rising",
+          "fx": "usd_strong",
+          "risk": "risk_on_or_neutral",
+          "style": "value",
+          "region_tilt": "kr"
+        },
+        "thesis": "저밸류에이션 수출주(달러강세 우호) + 자율주행·로보틱스(피지컬 AI) 재평가 잠재력"
+      }
+    ]
+  },
   "changelog": [
     {
       "version": "v1.0-2027H1",
@@ -105,6 +406,11 @@
       "version": "v1.1-2027Q1",
       "date": "2026-12-31",
       "summary": "매월 전략 분석(monthly_analysis) + 분기말(3·6·9·12월) 자동 재분석·리밸런싱·전략 개정(2분기 연속 이탈 시 v2 개정) 이원화 체계 도입"
+    },
+    {
+      "version": "v1.1.1-2027Q1",
+      "date": "2026-12-31",
+      "summary": "안 2(보수적 관찰 전용) 유망 섹터 ETF 동적 워치리스트 추가 — 코어 모델 A/B/C 비중 0% 변경 없이 매월 거시환경 진단·15개 섹터 스코어링·KRX 전 종목 신규 급부상 레이더 반영"
     }
   ]
 }

@@ -25,6 +25,7 @@ import numpy as np
 import pandas as pd
 
 from src.paper_portfolio import CONFIG_PATH, load_strategy
+from src.sector_watchlist import evaluate_sector_watchlist, render_watchlist_markdown
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT_DIR / "data" / "raw"
@@ -293,6 +294,17 @@ def generate_quarterly_review(
 
     health_df.to_csv(SIM_DIR / f"review_{period_label}_holdings_health.csv", index=False, encoding="utf-8-sig")
     rebal_df.to_csv(SIM_DIR / f"review_{period_label}_rebalance_actions.csv", index=False, encoding="utf-8-sig")
+
+    watchlist_result: dict = {"enabled": False}
+    try:
+        watchlist_result = evaluate_sector_watchlist(
+            strategy,
+            as_of_end=q_end,
+            label=period_label,
+        )
+    except Exception as exc:
+        print(f"  [WARN] Sector watchlist evaluation skipped in quarterly review: {exc}")
+
     payload = {
         "period": period_label,
         "review_cycle": "quarterly",
@@ -304,6 +316,15 @@ def generate_quarterly_review(
         "model_evaluations": model_evals,
         "hypothesis_checks": hyp_results,
         "swap_candidates": health_df[health_df["verdict"].str.startswith("SWAP")]["ticker"].tolist(),
+        "sector_watchlist": {
+            "enabled": watchlist_result.get("enabled", False),
+            "macro_headline": watchlist_result.get("macro", {}).get("regime", {}).get("headline"),
+            "top_picks": [
+                {"ticker": p["ticker"], "name": p["name"], "theme": p["theme"], "total_score": p["total_score"]}
+                for p in watchlist_result.get("top_picks", [])
+            ],
+            "krx_emerging_radar": watchlist_result.get("krx_emerging_radar", []),
+        },
     }
     (SIM_DIR / f"review_{period_label}.json").write_text(
         json.dumps(payload, indent=2, ensure_ascii=False), encoding="utf-8"
@@ -404,6 +425,14 @@ def generate_quarterly_review(
         f"  - 단일 분기(3개월)의 단기 환율·스타일 변동만으로 장기 10년+ 코어 전략을 과잉 수정하지 않고 **`{strategy['strategy_version']}` 구조 유지 + 차기 월 적립금 우선 배분(`NEXT_DCA_PRIORITY`)**으로 비중 괴리를 흡수합니다.",
         f"  - 향후 **{watch_q_limit}개 분기 연속(6개월)** 동일 가설 이탈, 편입 종목 실부담비용 `+0.05%p` 초과 상승, 또는 동종 1위 대비 5점 이상 열위 발생 시 `config/strategy_v2_YYYYQX.json`을 생성해 신규 납입분부터 전략을 공식 개정합니다.",
     ]
+
+    if watchlist_result.get("enabled"):
+        lines += render_watchlist_markdown(
+            watchlist_result,
+            section_num=6,
+            is_quarterly=True,
+            is_live=not is_dress_rehearsal,
+        )
 
     out_md = REVIEWS_DIR / f"{period_label}_review.md"
     out_md.write_text("\n".join(lines) + "\n", encoding="utf-8")

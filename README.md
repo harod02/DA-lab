@@ -64,8 +64,9 @@ DA-lab/
 │   ├── screen_etfs.py           # 4대 축 정량 스코어카드 산출
 │   ├── backtest.py              # 이중 백테스트 엔진 (12년 프록시 + 국내 실데이터 + 세후 시뮬레이션)
 │   ├── paper_portfolio.py       # 2027년 1월+ 계좌별 정수 주 가상 투자 시뮬레이터 (분배금·IRP 70%·분기 리밸런싱)
-│   ├── monthly_analysis.py      # 매월 전략 분석·조기경보·익월 적립 우선배분 리포트 생성기
+│   ├── monthly_analysis.py      # 매월 전략 분석·조기경보·익월 적립 우선배분·섹터 워치리스트 리포트 생성기
 │   ├── quarterly_review.py      # 분기말 가설 사후 검증·종목 건전성 감사·전략 재반영 제안 엔진
+│   ├── sector_watchlist.py      # 안 2(관찰 전용): 월간 거시환경 진단·15개 섹터 스코어링·KRX 급부상 섹터 레이더
 │   ├── ci_runner.py             # GitHub Actions용 KST 월말/분기말 자동 실행 오케스트레이터
 │   ├── send_email.py            # 월간·분기 리포트 HTML 변환 및 차트 첨부 Gmail 자동 발송기
 │   ├── visualize.py             # 리서치 시각화 차트 5종 생성
